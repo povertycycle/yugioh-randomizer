@@ -1,0 +1,2749 @@
+{
+  "2017": {
+    "set_name": "Yu-Gi-Oh! World Championship 2017 prize cards",
+    "tcg_date": ["2017-08-13"]
+  },
+  "2018": {
+    "set_name": "Yu-Gi-Oh! World Championship 2018 prize cards",
+    "tcg_date": ["2018-08-05"]
+  },
+  "2019": {
+    "set_name": "Yu-Gi-Oh! World Championship 2019 Japanese National Qualifiers prize cards",
+    "tcg_date": ["2019-02-01"]
+  },
+  "2020": {
+    "set_name": "KC Grand Tournament prize card",
+    "tcg_date": ["2020-08-29"]
+  },
+  "2021": {
+    "set_name": "KC Grand Tournament 2021 prize card",
+    "tcg_date": ["2021-08-28"]
+  },
+  "YS15": {
+    "set_name": "2-Player Starter Deck: Yuya & Declan",
+    "tcg_date": ["2015-05-28", "2015-05-29"]
+  },
+  "STAS": {
+    "set_name": "2-Player Starter Set",
+    "tcg_date": ["2024-01-26"]
+  },
+  "CT10": {
+    "set_name": "2013 Collectible Tins Wave 1",
+    "tcg_date": ["2013-08-30", "2013-11-22"]
+  },
+  "MP14": {
+    "set_name": "2014 Mega-Tin Mega Pack",
+    "tcg_date": ["2014-08-28"]
+  },
+  "CT11": {
+    "set_name": "2014 Mega-Tins",
+    "tcg_date": ["2014-08-28"]
+  },
+  "MP15": {
+    "set_name": "2015 Mega-Tin Mega Pack",
+    "tcg_date": ["2015-09-17"]
+  },
+  "CT12": {
+    "set_name": "2015 Mega-Tins",
+    "tcg_date": ["2015-09-17"]
+  },
+  "MP16": {
+    "set_name": "2016 Mega-Tin Mega Pack",
+    "tcg_date": ["2016-09-01"]
+  },
+  "CT13": {
+    "set_name": "2016 Mega-Tins",
+    "tcg_date": ["2016-09-01"]
+  },
+  "MP17": {
+    "set_name": "2017 Mega-Tin Mega Pack",
+    "tcg_date": ["2017-08-24"]
+  },
+  "CT14": {
+    "set_name": "2017 Mega-Tins",
+    "tcg_date": ["2017-08-24"]
+  },
+  "MP18": {
+    "set_name": "2018 Mega-Tin Mega Pack",
+    "tcg_date": ["2018-08-30"]
+  },
+  "CT15": {
+    "set_name": "2018 Mega-Tins",
+    "tcg_date": ["2018-08-30"]
+  },
+  "TN19": {
+    "set_name": "2019 Gold Sarcophagus Tin",
+    "tcg_date": ["2019-08-29"]
+  },
+  "MP19": {
+    "set_name": "2019 Gold Sarcophagus Tin Mega Pack",
+    "tcg_date": ["2019-08-29"]
+  },
+  "MP20": {
+    "set_name": "2020 Tin of Lost Memories",
+    "tcg_date": ["2020-08-27"]
+  },
+  "MP21": {
+    "set_name": "2021 Tin of Ancient Battles",
+    "tcg_date": ["2021-09-30"]
+  },
+  "MP22": {
+    "set_name": "2022 Tin of the Pharaoh's Gods",
+    "tcg_date": ["2022-09-14"]
+  },
+  "MP25": {
+    "set_name": "2025 Mega-Pack Tin",
+    "tcg_date": ["2025-09-04"]
+  },
+  "RA01": {
+    "set_name": "25th Anniversary Rarity Collection",
+    "tcg_date": ["2023-11-02"]
+  },
+  "RA02": {
+    "set_name": "25th Anniversary Rarity Collection II",
+    "tcg_date": ["2024-05-23"]
+  },
+  "TN23": {
+    "set_name": "25th Anniversary Tin: Dueling Heroes",
+    "tcg_date": ["2023-09-07"]
+  },
+  "MP23": {
+    "set_name": "25th Anniversary Tin: Dueling Heroes Mega Pack",
+    "tcg_date": ["2023-09-07"]
+  },
+  "MP24": {
+    "set_name": "25th Anniversary Tin: Dueling Mirrors",
+    "tcg_date": ["2024-09-19"]
+  },
+  "KC01": {
+    "set_name": "25th Anniversary Ultimate Kaiba Set",
+    "tcg_date": ["2024-03-01"]
+  },
+  "ABPF": {
+    "set_name": "Absolute Powerforce",
+    "tcg_date": ["2010-02-12", "2010-02-06", "2010-03-26"]
+  },
+  "ABYR": {
+    "set_name": "Abyss Rising",
+    "tcg_date": ["2012-11-09", "2012-11-03", "2012-12-05"]
+  },
+  "ADC1": {
+    "set_name": "Adidas collaboration card",
+    "tcg_date": ["2024-02-14"]
+  },
+  "DEM4": {
+    "set_name": "Advanced Demo Deck Extra Pack",
+    "tcg_date": ["2018-01-06"]
+  },
+  "AGOV": {
+    "set_name": "Age of Overlord",
+    "tcg_date": ["2023-10-19"]
+  },
+  "ALIN": {
+    "set_name": "Alliance Insight",
+    "tcg_date": ["2025-05-01"]
+  },
+  "AMDE": {
+    "set_name": "Amazing Defenders",
+    "tcg_date": ["2023-01-19"]
+  },
+  "ANGU": {
+    "set_name": "Ancient Guardians",
+    "tcg_date": ["2021-04-29"]
+  },
+  "ANPR": {
+    "set_name": "Ancient Prophecy",
+    "tcg_date": ["2009-09-01", "2009-08-15", "2009-10-09"]
+  },
+  "AST": {
+    "set_name": "Ancient Sanctuary",
+    "tcg_date": ["2004-06-01"]
+  },
+  "YAP1": {
+    "set_name": "Anniversary Pack",
+    "tcg_date": ["2008-12-08"]
+  },
+  "AP08": {
+    "set_name": "Astral Pack Eight",
+    "tcg_date": ["2015-10-23"]
+  },
+  "AP05": {
+    "set_name": "Astral Pack Five",
+    "tcg_date": ["2014-07-25"]
+  },
+  "AP04": {
+    "set_name": "Astral Pack Four",
+    "tcg_date": ["2014-02-07"]
+  },
+  "AP01": {
+    "set_name": "Astral Pack One",
+    "tcg_date": ["2012-11-23"]
+  },
+  "AP07": {
+    "set_name": "Astral Pack Seven",
+    "tcg_date": ["2015-06-04"]
+  },
+  "AP06": {
+    "set_name": "Astral Pack Six",
+    "tcg_date": ["2014-12-05"]
+  },
+  "AP03": {
+    "set_name": "Astral Pack Three",
+    "tcg_date": ["2013-09-13"]
+  },
+  "AP02": {
+    "set_name": "Astral Pack Two",
+    "tcg_date": ["2013-04-19"]
+  },
+  "BACH": {
+    "set_name": "Battle of Chaos",
+    "tcg_date": ["2022-02-10"]
+  },
+  "BP02": {
+    "set_name": "Battle Pack 2: War of the Giants",
+    "tcg_date": ["2013-06-28"]
+  },
+  "BP03": {
+    "set_name": "Battle Pack 3: Monster League",
+    "tcg_date": ["2014-07-31"]
+  },
+  "BATT": {
+    "set_name": "Battle Pack Tournament Prize Cards",
+    "tcg_date": ["2012-05-29"]
+  },
+  "BP01": {
+    "set_name": "Battle Pack: Epic Dawn",
+    "tcg_date": ["2012-05-24"]
+  },
+  "BLAR": {
+    "set_name": "Battles of Legend: Armageddon",
+    "tcg_date": ["2020-07-23"]
+  },
+  "BLC1": {
+    "set_name": "Battles of Legend: Chapter 1",
+    "tcg_date": ["2024-02-22"]
+  },
+  "BLCR": {
+    "set_name": "Battles of Legend: Crystal Revenge",
+    "tcg_date": ["2022-11-17"]
+  },
+  "BLGG": {
+    "set_name": "Battles of Legend: Glorious Gallery",
+    "tcg_date": ["2026-06-04"]
+  },
+  "BLHR": {
+    "set_name": "Battles of Legend: Hero's Revenge",
+    "tcg_date": ["2019-07-11"]
+  },
+  "BLLR": {
+    "set_name": "Battles of Legend: Light's Revenge",
+    "tcg_date": ["2017-07-06"]
+  },
+  "BLMM": {
+    "set_name": "Battles of Legend: Monster Mayhem",
+    "tcg_date": ["2025-08-28"]
+  },
+  "BLMR": {
+    "set_name": "Battles of Legend: Monstrous Revenge",
+    "tcg_date": ["2023-06-22"]
+  },
+  "BLRR": {
+    "set_name": "Battles of Legend: Relentless Revenge",
+    "tcg_date": ["2018-06-28"]
+  },
+  "BLTR": {
+    "set_name": "Battles of Legend: Terminal Revenge",
+    "tcg_date": ["2024-06-20"]
+  },
+  "BETB": {
+    "set_name": "Beyond the Brave",
+    "tcg_date": ["2026-10-08"]
+  },
+  "BLZD": {
+    "set_name": "Blazing Dominion",
+    "tcg_date": ["2026-05-07"]
+  },
+  "BLVO": {
+    "set_name": "Blazing Vortex",
+    "tcg_date": ["2021-02-04", "2021-01-30"]
+  },
+  "SBPR": {
+    "set_name": "Blue-Eyes Alternative White Dragon Sweepstakes",
+    "tcg_date": ["2021-12-01", "2021-06-01", "2020-10-01", "2020-12-07"]
+  },
+  "BPT": {
+    "set_name": "Booster Pack Collectors Tins 2002",
+    "tcg_date": ["2002-10-04", "2003-09-01"]
+  },
+  "BOSH": {
+    "set_name": "Breakers of Shadow",
+    "tcg_date": ["2016-01-14", "2016-01-09", "2016-02-25"]
+  },
+  "BROL": {
+    "set_name": "Brothers of Legend",
+    "tcg_date": ["2021-12-02"]
+  },
+  "BODE": {
+    "set_name": "Burst of Destiny",
+    "tcg_date": ["2021-11-04"]
+  },
+  "BPRO": {
+    "set_name": "Burst Protocol",
+    "tcg_date": ["2026-02-05"]
+  },
+  "CP08": {
+    "set_name": "Champion Pack: Game Eight",
+    "tcg_date": ["2009-01-05"]
+  },
+  "CP05": {
+    "set_name": "Champion Pack: Game Five",
+    "tcg_date": ["2008-01-08"]
+  },
+  "CP04": {
+    "set_name": "Champion Pack: Game Four",
+    "tcg_date": ["2007-09-06"]
+  },
+  "CP01": {
+    "set_name": "Champion Pack: Game One",
+    "tcg_date": ["2006-11-11"]
+  },
+  "CP07": {
+    "set_name": "Champion Pack: Game Seven",
+    "tcg_date": ["2008-09-01"]
+  },
+  "CP06": {
+    "set_name": "Champion Pack: Game Six",
+    "tcg_date": ["2008-05-12"]
+  },
+  "CP03": {
+    "set_name": "Champion Pack: Game Three",
+    "tcg_date": ["2007-05-15"]
+  },
+  "CP02": {
+    "set_name": "Champion Pack: Game Two",
+    "tcg_date": ["2007-02-06"]
+  },
+  "CHIM": {
+    "set_name": "Chaos Impact",
+    "tcg_date": ["2019-10-24", "2019-10-19", "2019-12-05"]
+  },
+  "CORI": {
+    "set_name": "Chaos Origins",
+    "tcg_date": ["2026-07-02"]
+  },
+  "CIBR": {
+    "set_name": "Circuit Break",
+    "tcg_date": ["2017-10-19", "2017-10-14", "2017-12-07"]
+  },
+  "CORE": {
+    "set_name": "Clash of Rebellions",
+    "tcg_date": ["2015-08-06", "2015-08-01", "2015-12-11"]
+  },
+  "COTD": {
+    "set_name": "Code of the Duelist",
+    "tcg_date": ["2017-08-03", "2017-07-29", "2017-09-21"]
+  },
+  "CT1": {
+    "set_name": "Collectible Tins 2004",
+    "tcg_date": ["2004-09-01"]
+  },
+  "CT2": {
+    "set_name": "Collectible Tins 2005",
+    "tcg_date": ["2005-09-01"]
+  },
+  "CT03": {
+    "set_name": "Collectible Tins 2006 Wave 1",
+    "tcg_date": ["2006-09-11", "2006-11-01"]
+  },
+  "CT04": {
+    "set_name": "Collectible Tins 2007 Wave 1",
+    "tcg_date": ["2007-08-29", "2007-11-15"]
+  },
+  "CT05": {
+    "set_name": "Collectible Tins 2008 Wave 1",
+    "tcg_date": ["2008-08-18", "2008-11-03", "2008-09-23"]
+  },
+  "CT06": {
+    "set_name": "Collectible Tins 2009 Wave 1",
+    "tcg_date": ["2009-08-18", "2009-11-03", "2009-09-22"]
+  },
+  "CT07": {
+    "set_name": "Collectible Tins 2010 Wave 1",
+    "tcg_date": ["2010-08-31", "2010-11-02"]
+  },
+  "CT08": {
+    "set_name": "Collectible Tins 2011 Wave 1",
+    "tcg_date": ["2011-08-25", "2011-11-01"]
+  },
+  "CT09": {
+    "set_name": "Collectible Tins 2012 Wave 1",
+    "tcg_date": ["2012-08-10", "2012-10-26", "2013-01-18"]
+  },
+  "CBLZ": {
+    "set_name": "Cosmo Blazer",
+    "tcg_date": ["2013-01-25", "2013-01-19", "2013-03-21"]
+  },
+  "CRMS": {
+    "set_name": "Crimson Crisis",
+    "tcg_date": ["2009-03-03", "2009-02-28", "2009-04-07"]
+  },
+  "CRC1": {
+    "set_name": "Crocs collaboration card",
+    "tcg_date": [null]
+  },
+  "CROS": {
+    "set_name": "Crossed Souls",
+    "tcg_date": ["2015-05-14", "2015-05-09", "2015-07-02"]
+  },
+  "CRBR": {
+    "set_name": "Crossover Breakers",
+    "tcg_date": ["2024-12-05"]
+  },
+  "CSOC": {
+    "set_name": "Crossroads of Chaos",
+    "tcg_date": ["2008-11-18", "2008-11-01", "2008-12-09"]
+  },
+  "SDCR": {
+    "set_name": "Cyber Dragon Revolution Structure Deck",
+    "tcg_date": ["2014-02-06"]
+  },
+  "CDIP": {
+    "set_name": "Cyberdark Impact",
+    "tcg_date": ["2006-11-15"]
+  },
+  "SP02": {
+    "set_name": "Cyberdark Impact Sneak Peek Participation Card",
+    "tcg_date": ["2006-11-04", "2006-08-05"]
+  },
+  "CYHO": {
+    "set_name": "Cybernetic Horizon",
+    "tcg_date": ["2018-07-26", "2018-07-21", "2018-09-13"]
+  },
+  "CRV": {
+    "set_name": "Cybernetic Revolution",
+    "tcg_date": ["2005-08-17"]
+  },
+  "SP1": {
+    "set_name": "Cybernetic Revolution Sneak Peek Participation Card",
+    "tcg_date": ["2005-08-06", "2005-11-05", "2005-02-26", "2005-05-28"]
+  },
+  "CYAC": {
+    "set_name": "Cyberstorm Access",
+    "tcg_date": ["2023-05-04"]
+  },
+  "DB1": {
+    "set_name": "Dark Beginning 1",
+    "tcg_date": ["2004-10-12"]
+  },
+  "DB": {
+    "set_name": "Dark Beginning 2",
+    "tcg_date": ["2005-07-27"]
+  },
+  "DCR": {
+    "set_name": "Dark Crisis",
+    "tcg_date": ["2003-12-01", "2023-04-20"]
+  },
+  "DLG1": {
+    "set_name": "Dark Legends",
+    "tcg_date": ["2008-11-21"]
+  },
+  "DANE": {
+    "set_name": "Dark Neostorm",
+    "tcg_date": ["2019-05-02", "2019-04-27", "2019-06-13"]
+  },
+  "DR1": {
+    "set_name": "Dark Revelation Volume 1",
+    "tcg_date": ["2005-03-19"]
+  },
+  "DR2": {
+    "set_name": "Dark Revelation Volume 2",
+    "tcg_date": ["2005-10-20"]
+  },
+  "DR3": {
+    "set_name": "Dark Revelation Volume 3",
+    "tcg_date": ["2006-11-25"]
+  },
+  "DR04": {
+    "set_name": "Dark Revelation Volume 4",
+    "tcg_date": ["2007-11-14"]
+  },
+  "DASA": {
+    "set_name": "Dark Saviors",
+    "tcg_date": ["2018-05-24"]
+  },
+  "DABL": {
+    "set_name": "Darkwing Blast",
+    "tcg_date": ["2022-10-20"]
+  },
+  "DAMA": {
+    "set_name": "Dawn of Majesty",
+    "tcg_date": ["2021-08-12", "2021-08-07"]
+  },
+  "DEM2": {
+    "set_name": "Demo Deck 2015",
+    "tcg_date": ["2015-03-30"]
+  },
+  "DEM3": {
+    "set_name": "Demo Deck 2016",
+    "tcg_date": ["2016-01-14"]
+  },
+  "DEM1": {
+    "set_name": "Demo Pack",
+    "tcg_date": ["2011-02-12"]
+  },
+  "DESO": {
+    "set_name": "Destiny Soldiers",
+    "tcg_date": ["2016-11-17"]
+  },
+  "DIFO": {
+    "set_name": "Dimension Force",
+    "tcg_date": ["2022-05-19"]
+  },
+  "DOCS": {
+    "set_name": "Dimension of Chaos",
+    "tcg_date": ["2015-11-05", "2015-10-31", "2015-12-10"]
+  },
+  "SR04": {
+    "set_name": "Dinosmasher's Fury Structure Deck",
+    "tcg_date": ["2017-04-13"]
+  },
+  "DOOD": {
+    "set_name": "Doom of Dimensions",
+    "tcg_date": ["2025-09-25"]
+  },
+  "SDDC": {
+    "set_name": "Dragons Collide Structure Deck",
+    "tcg_date": ["2012-02-03"]
+  },
+  "DRLG": {
+    "set_name": "Dragons of Legend",
+    "tcg_date": ["2014-04-25"]
+  },
+  "DRL2": {
+    "set_name": "Dragons of Legend 2",
+    "tcg_date": ["2015-07-16"]
+  },
+  "DLCS": {
+    "set_name": "Dragons of Legend: The Complete Series",
+    "tcg_date": ["2020-09-10"]
+  },
+  "DRL3": {
+    "set_name": "Dragons of Legend: Unleashed",
+    "tcg_date": ["2016-08-18"]
+  },
+  "SDDL": {
+    "set_name": "Dragunity Legion Structure Deck",
+    "tcg_date": ["2011-03-04"]
+  },
+  "DUDE": {
+    "set_name": "Duel Devastator",
+    "tcg_date": ["2019-10-10"]
+  },
+  "DDY1": {
+    "set_name": "Duel Disk - Yusei Version",
+    "tcg_date": ["2009-11-01"]
+  },
+  "DMG": {
+    "set_name": "Duel Master's Guide promotional cards",
+    "tcg_date": ["2003-10-28"]
+  },
+  "DUOV": {
+    "set_name": "Duel Overload",
+    "tcg_date": ["2020-03-19"]
+  },
+  "DUPO": {
+    "set_name": "Duel Power",
+    "tcg_date": ["2019-04-03"]
+  },
+  "DTP1": {
+    "set_name": "Duel Terminal - Preview Wave 1",
+    "tcg_date": ["2008-08-04", "2009-06-20"]
+  },
+  "DT01": {
+    "set_name": "Duel Terminal 1",
+    "tcg_date": ["2010-01-29"]
+  },
+  "DT02": {
+    "set_name": "Duel Terminal 2",
+    "tcg_date": ["2010-05-25"]
+  },
+  "DT03": {
+    "set_name": "Duel Terminal 3",
+    "tcg_date": ["2010-09-25"]
+  },
+  "DT04": {
+    "set_name": "Duel Terminal 4",
+    "tcg_date": ["2011-01-25"]
+  },
+  "DT05": {
+    "set_name": "Duel Terminal 5",
+    "tcg_date": ["2011-05-29", "2011-09-29"]
+  },
+  "DT06": {
+    "set_name": "Duel Terminal 6",
+    "tcg_date": ["2012-02-03", "2012-05-25"]
+  },
+  "DT07": {
+    "set_name": "Duel Terminal 7",
+    "tcg_date": ["2012-09-28", "2013-02-01"]
+  },
+  "DUEA": {
+    "set_name": "Duelist Alliance",
+    "tcg_date": ["2014-08-14", "2014-08-09", "2014-09-11"]
+  },
+  "DL13": {
+    "set_name": "Duelist League 13 participation cards",
+    "tcg_date": ["2011-12-01"]
+  },
+  "DL14": {
+    "set_name": "Duelist League 14 participation cards",
+    "tcg_date": ["2012-06-01"]
+  },
+  "DL15": {
+    "set_name": "Duelist League 15 participation cards",
+    "tcg_date": ["2012-12-15"]
+  },
+  "DL16": {
+    "set_name": "Duelist League 16 participation cards",
+    "tcg_date": ["2013-07-01"]
+  },
+  "DL17": {
+    "set_name": "Duelist League 17 participation cards",
+    "tcg_date": ["2013-12-13"]
+  },
+  "DL18": {
+    "set_name": "Duelist League 18 participation cards",
+    "tcg_date": ["2014-06-27"]
+  },
+  "DL11": {
+    "set_name": "Duelist League 2 participation cards",
+    "tcg_date": ["2010-12-01"]
+  },
+  "DL09": {
+    "set_name": "Duelist League 2010 participation cards",
+    "tcg_date": ["2009-08-15"]
+  },
+  "DL12": {
+    "set_name": "Duelist League 3 participation cards",
+    "tcg_date": ["2011-06-01"]
+  },
+  "DLDI": {
+    "set_name": "Duelist League Demo 2010",
+    "tcg_date": ["2009-08-01"]
+  },
+  "DL1": {
+    "set_name": "Duelist League Series 1 participation cards",
+    "tcg_date": ["2003-01-01"]
+  },
+  "DL10": {
+    "set_name": "Duelist League Series 10 participation card",
+    "tcg_date": ["2006-04-28"]
+  },
+  "DL2": {
+    "set_name": "Duelist League Series 2 participation cards",
+    "tcg_date": ["2006-04-28"]
+  },
+  "DL3": {
+    "set_name": "Duelist League Series 3 participation card",
+    "tcg_date": ["2006-04-28"]
+  },
+  "DL4": {
+    "set_name": "Duelist League Series 4 participation card",
+    "tcg_date": ["2006-04-28"]
+  },
+  "DL5": {
+    "set_name": "Duelist League Series 5 participation card",
+    "tcg_date": ["2006-04-28"]
+  },
+  "DL6": {
+    "set_name": "Duelist League Series 6 participation card",
+    "tcg_date": ["2004-12-01"]
+  },
+  "DL7": {
+    "set_name": "Duelist League Series 7 participation card",
+    "tcg_date": ["2005-04-01"]
+  },
+  "DL8": {
+    "set_name": "Duelist League Series 8 participation card",
+    "tcg_date": ["2005-06-30"]
+  },
+  "DL9": {
+    "set_name": "Duelist League Series 9 participation card",
+    "tcg_date": ["2006-01-03"]
+  },
+  "DUNE": {
+    "set_name": "Duelist Nexus",
+    "tcg_date": ["2023-07-27"]
+  },
+  "DPCT": {
+    "set_name": "Duelist Pack Collection Tin 2008",
+    "tcg_date": ["2008-03-11", "2010-03-05", "2008-03-23"]
+  },
+  "RGBT": {
+    "set_name": "Duelist Pack Collection Tin 2009",
+    "tcg_date": ["2009-03-10", "2009-05-12", "2009-05-02", "2009-06-23"]
+  },
+  "DPC5": {
+    "set_name": "Duelist Pack Collection Tin 2011",
+    "tcg_date": ["2011-03-31"]
+  },
+  "DP05": {
+    "set_name": "Duelist Pack: Aster Phoenix",
+    "tcg_date": ["2007-02-07"]
+  },
+  "DPBC": {
+    "set_name": "Duelist Pack: Battle City",
+    "tcg_date": ["2015-06-19"]
+  },
+  "DP2": {
+    "set_name": "Duelist Pack: Chazz Princeton",
+    "tcg_date": ["2006-02-08"]
+  },
+  "DP11": {
+    "set_name": "Duelist Pack: Crow",
+    "tcg_date": ["2011-05-27"]
+  },
+  "DPDG": {
+    "set_name": "Duelist Pack: Dimensional Guardians",
+    "tcg_date": ["2017-05-25"]
+  },
+  "DP1": {
+    "set_name": "Duelist Pack: Jaden Yuki",
+    "tcg_date": ["2006-02-08"]
+  },
+  "DP03": {
+    "set_name": "Duelist Pack: Jaden Yuki 2",
+    "tcg_date": ["2007-02-07"]
+  },
+  "DP06": {
+    "set_name": "Duelist Pack: Jaden Yuki 3",
+    "tcg_date": ["2008-01-26"]
+  },
+  "DP07": {
+    "set_name": "Duelist Pack: Jesse Anderson",
+    "tcg_date": ["2008-01-26"]
+  },
+  "DPKB": {
+    "set_name": "Duelist Pack: Kaiba",
+    "tcg_date": ["2010-04-16"]
+  },
+  "DPRP": {
+    "set_name": "Duelist Pack: Rivals of the Pharaoh",
+    "tcg_date": ["2016-09-15"]
+  },
+  "DPK": {
+    "set_name": "Duelist Pack: Special Edition",
+    "tcg_date": ["2006-03-09"]
+  },
+  "DPYG": {
+    "set_name": "Duelist Pack: Yugi",
+    "tcg_date": ["2009-07-07"]
+  },
+  "DP08": {
+    "set_name": "Duelist Pack: Yusei",
+    "tcg_date": ["2009-02-24"]
+  },
+  "DP09": {
+    "set_name": "Duelist Pack: Yusei 2",
+    "tcg_date": ["2010-01-15"]
+  },
+  "DP10": {
+    "set_name": "Duelist Pack: Yusei 3",
+    "tcg_date": ["2011-01-21"]
+  },
+  "DP04": {
+    "set_name": "Duelist Pack: Zane Truesdale",
+    "tcg_date": ["2007-03-07"]
+  },
+  "DREV": {
+    "set_name": "Duelist Revolution",
+    "tcg_date": ["2010-08-17", "2010-08-07", "2010-09-21"]
+  },
+  "DUSA": {
+    "set_name": "Duelist Saga",
+    "tcg_date": ["2017-03-30"]
+  },
+  "DUAD": {
+    "set_name": "Duelist's Advance",
+    "tcg_date": ["2025-07-03"]
+  },
+  "EFC1": {
+    "set_name": "EFootball collaboration cards",
+    "tcg_date": [null]
+  },
+  "EGO1": {
+    "set_name": "Egyptian God Deck: Obelisk the Tormentor",
+    "tcg_date": ["2021-06-17"]
+  },
+  "EGS1": {
+    "set_name": "Egyptian God Deck: Slifer the Sky Dragon",
+    "tcg_date": ["2021-06-17"]
+  },
+  "EEN": {
+    "set_name": "Elemental Energy",
+    "tcg_date": ["2005-11-16", "2005-11-30"]
+  },
+  "SR01": {
+    "set_name": "Emperor of Darkness Structure Deck",
+    "tcg_date": ["2016-01-28"]
+  },
+  "EOJ": {
+    "set_name": "Enemy of Justice",
+    "tcg_date": ["2006-05-17"]
+  },
+  "SP2": {
+    "set_name": "Enemy of Justice Sneak Peek Participation Card",
+    "tcg_date": ["2006-05-13", "2006-02-18"]
+  },
+  "ETCO": {
+    "set_name": "Eternity Code",
+    "tcg_date": ["2020-04-30", "2020-04-25"]
+  },
+  "EVSD": {
+    "set_name": "Event Pack Speed Duel",
+    "tcg_date": ["2019-08-01", "2019-08-17"]
+  },
+  "EP1": {
+    "set_name": "Exclusive Pack",
+    "tcg_date": ["2004-07-25", "2004-05-15"]
+  },
+  "EXFO": {
+    "set_name": "Extreme Force",
+    "tcg_date": ["2018-02-01", "2018-01-27", "2018-03-22"]
+  },
+  "EXVC": {
+    "set_name": "Extreme Victory",
+    "tcg_date": ["2011-05-06", "2011-04-30"]
+  },
+  "FFSE": {
+    "set_name": "Fire Fists: Special Edition",
+    "tcg_date": ["2014-04-04"]
+  },
+  "FIGA": {
+    "set_name": "Fists of the Gadgets",
+    "tcg_date": ["2019-08-22"]
+  },
+  "FLOD": {
+    "set_name": "Flames of Destruction",
+    "tcg_date": ["2018-05-03", "2018-04-28", "2018-06-07"]
+  },
+  "FET": {
+    "set_name": "Flaming Eternity",
+    "tcg_date": ["2005-03-01"]
+  },
+  "FL1": {
+    "set_name": "Forbidden Legacy",
+    "tcg_date": ["2005-10-01"]
+  },
+  "FOTB": {
+    "set_name": "Force of the Breaker",
+    "tcg_date": ["2007-05-16", "2007-05-05", "2007-06-25"]
+  },
+  "FUEN": {
+    "set_name": "Fusion Enforcers",
+    "tcg_date": ["2017-02-23"]
+  },
+  "GAOV": {
+    "set_name": "Galactic Overlord",
+    "tcg_date": ["2012-05-08", "2012-04-28"]
+  },
+  "SDGU": {
+    "set_name": "Gates of the Underworld Structure Deck",
+    "tcg_date": ["2011-10-13"]
+  },
+  "SDGR": {
+    "set_name": "Geargia Rampage Structure Deck",
+    "tcg_date": ["2014-10-16"]
+  },
+  "GENF": {
+    "set_name": "Generation Force",
+    "tcg_date": ["2011-08-16", "2011-08-06", "2011-09-15"]
+  },
+  "GEIM": {
+    "set_name": "Genesis Impact",
+    "tcg_date": ["2020-12-03"]
+  },
+  "GFTP": {
+    "set_name": "Ghosts From the Past",
+    "tcg_date": ["2021-04-15"]
+  },
+  "GFP2": {
+    "set_name": "Ghosts From the Past: The 2nd Haunting",
+    "tcg_date": ["2022-05-05"]
+  },
+  "GLAS": {
+    "set_name": "Gladiator's Assault",
+    "tcg_date": ["2007-11-14", "2007-11-03", "2007-12-12"]
+  },
+  "GLVI": {
+    "set_name": "Glorious Victors",
+    "tcg_date": ["2026-12-03"]
+  },
+  "GLD1": {
+    "set_name": "Gold Series",
+    "tcg_date": ["2008-04-02"]
+  },
+  "GLD2": {
+    "set_name": "Gold Series 2009",
+    "tcg_date": ["2009-04-21"]
+  },
+  "GLD3": {
+    "set_name": "Gold Series 3",
+    "tcg_date": ["2010-06-18"]
+  },
+  "GLD4": {
+    "set_name": "Gold Series 4: Pyramids Edition",
+    "tcg_date": ["2011-06-24"]
+  },
+  "GLD5": {
+    "set_name": "Gold Series: Haunted Mine",
+    "tcg_date": ["2012-06-07"]
+  },
+  "GXNG": {
+    "set_name": "GX Next Generation",
+    "tcg_date": ["2007-11-03"]
+  },
+  "SDHS": {
+    "set_name": "HERO Strike Structure Deck",
+    "tcg_date": ["2015-01-29"]
+  },
+  "HA01": {
+    "set_name": "Hidden Arsenal",
+    "tcg_date": ["2009-11-05"]
+  },
+  "HA02": {
+    "set_name": "Hidden Arsenal 2",
+    "tcg_date": ["2010-07-15"]
+  },
+  "HA03": {
+    "set_name": "Hidden Arsenal 3",
+    "tcg_date": ["2010-12-02"]
+  },
+  "HA04": {
+    "set_name": "Hidden Arsenal 4: Trishula's Triumph",
+    "tcg_date": ["2011-04-15"]
+  },
+  "HA05": {
+    "set_name": "Hidden Arsenal 5: Steelswarm Invasion",
+    "tcg_date": ["2011-12-01"]
+  },
+  "H5SE": {
+    "set_name": "Hidden Arsenal 5: Steelswarm Invasion: Special Edition",
+    "tcg_date": ["2012-03-30"]
+  },
+  "HA06": {
+    "set_name": "Hidden Arsenal 6: Omega Xyz",
+    "tcg_date": ["2012-07-24"]
+  },
+  "HA07": {
+    "set_name": "Hidden Arsenal 7: Knight of Stars",
+    "tcg_date": ["2013-04-26"]
+  },
+  "HAC1": {
+    "set_name": "Hidden Arsenal: Chapter 1",
+    "tcg_date": ["2022-02-24"]
+  },
+  "HASE": {
+    "set_name": "Hidden Arsenal: Special Edition",
+    "tcg_date": ["2011-07-22"]
+  },
+  "HISU": {
+    "set_name": "Hidden Summoners",
+    "tcg_date": ["2018-11-15"]
+  },
+  "HSRD": {
+    "set_name": "High-Speed Riders",
+    "tcg_date": ["2015-10-01"]
+  },
+  "HL1": {
+    "set_name": "Hobby League 1 participation cards A",
+    "tcg_date": ["2004-10-01", "2004-01-01", "2005-01-01"]
+  },
+  "HL2": {
+    "set_name": "Hobby League 2 participation card A",
+    "tcg_date": ["2006-01-01"]
+  },
+  "HL03": {
+    "set_name": "Hobby League 3 participation card A",
+    "tcg_date": ["2006-01-01"]
+  },
+  "HL04": {
+    "set_name": "Hobby League 4 participation card A",
+    "tcg_date": ["2007-01-01", "2007-08-04", "2007-11-10"]
+  },
+  "HL05": {
+    "set_name": "Hobby League 5 participation card A",
+    "tcg_date": ["2007-01-01"]
+  },
+  "HL06": {
+    "set_name": "Hobby League 6 participation card A",
+    "tcg_date": ["2008-01-21", "2008-01-01"]
+  },
+  "HL07": {
+    "set_name": "Hobby League 7 participation card A",
+    "tcg_date": ["2008-01-01"]
+  },
+  "IGAS": {
+    "set_name": "Ignition Assault",
+    "tcg_date": ["2020-01-30", "2020-01-25", "2020-03-05"]
+  },
+  "IOC": {
+    "set_name": "Invasion of Chaos",
+    "tcg_date": ["2004-03-01", "2004-04-01"]
+  },
+  "INOV": {
+    "set_name": "Invasion: Vengeance",
+    "tcg_date": ["2016-11-03", "2016-10-29", "2016-12-08"]
+  },
+  "JOTL": {
+    "set_name": "Judgment of the Light",
+    "tcg_date": ["2013-08-08", "2013-08-03", "2013-09-27"]
+  },
+  "JUSH": {
+    "set_name": "Justice Hunters",
+    "tcg_date": ["2025-07-31"]
+  },
+  "KACB": {
+    "set_name": "Kaiba's Collector Box",
+    "tcg_date": ["2017-11-17", "2018-03-29"]
+  },
+  "KICO": {
+    "set_name": "King's Court",
+    "tcg_date": ["2021-07-08"]
+  },
+  "LON": {
+    "set_name": "Labyrinth of Nightmare",
+    "tcg_date": ["2003-03-01"]
+  },
+  "LOD": {
+    "set_name": "Legacy of Darkness",
+    "tcg_date": ["2003-06-06"]
+  },
+  "LEDE": {
+    "set_name": "Legacy of Destruction",
+    "tcg_date": ["2024-04-25"]
+  },
+  "LVAL": {
+    "set_name": "Legacy of the Valiant",
+    "tcg_date": ["2014-01-24", "2014-01-18", "2014-03-07"]
+  },
+  "LOB": {
+    "set_name": "Legend of Blue Eyes White Dragon",
+    "tcg_date": ["2002-03-08", "2023-04-20"]
+  },
+  "L5DD": {
+    "set_name": "Legendary 5D&apos;s Decks",
+    "tcg_date": ["2025-11-06"]
+  },
+  "LAVD": {
+    "set_name": "Legendary Arc-V Decks",
+    "tcg_date": ["2026-08-06"]
+  },
+  "LC01": {
+    "set_name": "Legendary Collection",
+    "tcg_date": ["2010-10-01", "2023-04-20"]
+  },
+  "LC02": {
+    "set_name": "Legendary Collection 2: The Duel Academy Years",
+    "tcg_date": ["2011-10-04"]
+  },
+  "LCGX": {
+    "set_name": "Legendary Collection 2: The Duel Academy Years Mega Pack",
+    "tcg_date": ["2011-10-04"]
+  },
+  "LC03": {
+    "set_name": "Legendary Collection 3: Yugi's World",
+    "tcg_date": ["2012-09-27"]
+  },
+  "LCYW": {
+    "set_name": "Legendary Collection 3: Yugi's World Mega Pack",
+    "tcg_date": ["2012-09-29"]
+  },
+  "LC04": {
+    "set_name": "Legendary Collection 4: Joey's World",
+    "tcg_date": ["2013-10-11"]
+  },
+  "LCJW": {
+    "set_name": "Legendary Collection 4: Joey's World Mega Pack",
+    "tcg_date": ["2013-10-11"]
+  },
+  "LC05": {
+    "set_name": "Legendary Collection 5D's",
+    "tcg_date": ["2014-10-23"]
+  },
+  "LC5D": {
+    "set_name": "Legendary Collection 5D's Mega Pack",
+    "tcg_date": ["2014-10-23"]
+  },
+  "LC06": {
+    "set_name": "Legendary Collection Kaiba",
+    "tcg_date": ["2018-03-08"]
+  },
+  "LCKC": {
+    "set_name": "Legendary Collection Kaiba Mega Pack",
+    "tcg_date": ["2018-03-08"]
+  },
+  "LDK2": {
+    "set_name": "Legendary Decks II",
+    "tcg_date": ["2016-10-06"]
+  },
+  "LEDD": {
+    "set_name": "Legendary Dragon Decks",
+    "tcg_date": ["2017-10-05"]
+  },
+  "LEDU": {
+    "set_name": "Legendary Duelists",
+    "tcg_date": ["2017-09-07"]
+  },
+  "LED2": {
+    "set_name": "Legendary Duelists: Ancient Millennium",
+    "tcg_date": ["2018-02-22"]
+  },
+  "LED9": {
+    "set_name": "Legendary Duelists: Duels From the Deep",
+    "tcg_date": ["2022-06-16"]
+  },
+  "LED5": {
+    "set_name": "Legendary Duelists: Immortal Destiny",
+    "tcg_date": ["2019-09-26"]
+  },
+  "LED6": {
+    "set_name": "Legendary Duelists: Magical Hero",
+    "tcg_date": ["2020-01-16"]
+  },
+  "LED7": {
+    "set_name": "Legendary Duelists: Rage of Ra",
+    "tcg_date": ["2020-09-24"]
+  },
+  "LDS1": {
+    "set_name": "Legendary Duelists: Season 1",
+    "tcg_date": ["2020-07-02"]
+  },
+  "LDS2": {
+    "set_name": "Legendary Duelists: Season 2",
+    "tcg_date": ["2021-01-21"]
+  },
+  "LDS3": {
+    "set_name": "Legendary Duelists: Season 3",
+    "tcg_date": ["2022-07-21"]
+  },
+  "LED4": {
+    "set_name": "Legendary Duelists: Sisters of the Rose",
+    "tcg_date": ["2019-01-10"]
+  },
+  "LD10": {
+    "set_name": "Legendary Duelists: Soulburning Volcano",
+    "tcg_date": ["2023-08-10"]
+  },
+  "LED8": {
+    "set_name": "Legendary Duelists: Synchro Storm",
+    "tcg_date": ["2021-10-28"]
+  },
+  "LED3": {
+    "set_name": "Legendary Duelists: White Dragon Abyss",
+    "tcg_date": ["2018-09-27"]
+  },
+  "LEHD": {
+    "set_name": "Legendary Hero Decks",
+    "tcg_date": ["2018-10-04"]
+  },
+  "L26D": {
+    "set_name": "Legendary Modern Decks 2026",
+    "tcg_date": ["2026-04-23"]
+  },
+  "LDPP": {
+    "set_name": "Light and Darkness Power Pack",
+    "tcg_date": ["2007-11-14"]
+  },
+  "LODT": {
+    "set_name": "Light of Destruction",
+    "tcg_date": ["2008-05-13", "2008-05-03", "2008-06-18"]
+  },
+  "LIOV": {
+    "set_name": "Lightning Overdrive",
+    "tcg_date": ["2021-06-03", "2021-05-29"]
+  },
+  "JUMP": {
+    "set_name": "Limited Edition 1",
+    "tcg_date": [
+      "2008-01-16",
+      "2007-07-15",
+      "2010-12-01",
+      "2011-12-01",
+      "2009-02-01",
+      "2011-06-01",
+      "2010-03-01",
+      "2006-05-01",
+      "2008-05-01",
+      "2010-05-01",
+      "2012-01-01",
+      "2012-03-01",
+      "2012-04-01",
+      "2006-11-01",
+      "2006-12-01",
+      "2007-01-01",
+      "2007-11-01",
+      "2007-04-21",
+      "2007-06-01",
+      "2007-09-01",
+      "2008-01-01",
+      "2008-11-05",
+      "2008-02-01",
+      "2008-09-01",
+      "2009-01-01",
+      "2009-11-01",
+      "2009-03-01",
+      "2009-06-01",
+      "2009-09-01",
+      "2010-01-01",
+      "2010-11-01",
+      "2010-07-01",
+      "2010-09-01",
+      "2011-01-01",
+      "2011-03-01",
+      "2011-04-01",
+      "2011-09-01",
+      "2012-05-30",
+      "2012-12-25",
+      "2012-08-27",
+      "2012-10-12",
+      "2015-05-07",
+      "2016-04-20",
+      "2017-04-01",
+      "2018-05-01",
+      "2014-08-18",
+      "2013-12-15",
+      "2018-12-01",
+      "2015-02-19",
+      "2016-01-18",
+      "2017-01-16",
+      "2018-01-01",
+      "2013-07-09",
+      "2015-07-01",
+      "2016-07-04",
+      "2017-06-30",
+      "2018-08-12",
+      "2013-03-15",
+      "2014-03-13",
+      "2014-10-08",
+      "2017-11-01",
+      "2018-11-21",
+      "2015-10-07",
+      "2016-10-06",
+      "2013-10-24"
+    ]
+  },
+  "25LP": {
+    "set_name": "Limited Pack World Championship 2025",
+    "tcg_date": ["2025-08-30"]
+  },
+  "26LP": {
+    "set_name": "Limited Pack World Championship 2026",
+    "tcg_date": [null]
+  },
+  "LTGY": {
+    "set_name": "Lord of the Tachyon Galaxy",
+    "tcg_date": ["2013-05-17", "2013-05-11"]
+  },
+  "SDLS": {
+    "set_name": "Lost Sanctuary Structure Deck",
+    "tcg_date": ["2011-06-10"]
+  },
+  "SDMM": {
+    "set_name": "Machina Mayhem Structure Deck",
+    "tcg_date": ["2010-02-19"]
+  },
+  "SR03": {
+    "set_name": "Machine Reactor Structure Deck",
+    "tcg_date": ["2017-04-13"]
+  },
+  "MRL": {
+    "set_name": "Magic Ruler",
+    "tcg_date": ["2002-09-16"]
+  },
+  "MFC": {
+    "set_name": "Magician's Force",
+    "tcg_date": ["2003-10-10"]
+  },
+  "MAMS": {
+    "set_name": "Magnificent Maestros",
+    "tcg_date": ["2026-11-12"]
+  },
+  "MAMA": {
+    "set_name": "Magnificent Mavens",
+    "tcg_date": ["2022-11-03"]
+  },
+  "MAMO": {
+    "set_name": "Magnificent Monsters",
+    "tcg_date": ["2026-09-04"]
+  },
+  "TYL": {
+    "set_name": "Make-A-Wish Foundation promotional card",
+    "tcg_date": ["2005-08-05"]
+  },
+  "MC1": {
+    "set_name": "Master Collection Volume 1",
+    "tcg_date": ["2004-12-01"]
+  },
+  "MC2": {
+    "set_name": "Master Collection Volume 2",
+    "tcg_date": ["2005-10-18"]
+  },
+  "SDMP": {
+    "set_name": "Master of Pendulum Structure Deck",
+    "tcg_date": ["2015-12-03"]
+  },
+  "MF01": {
+    "set_name": "Mattel Action Figure promotional cards: Series 1",
+    "tcg_date": ["2006-01-01"]
+  },
+  "MF02": {
+    "set_name": "Mattel Action Figure promotional cards: Series 2",
+    "tcg_date": ["2006-01-01"]
+  },
+  "MF03": {
+    "set_name": "Mattel Action Figure promotional cards: Series 3",
+    "tcg_date": ["2006-01-01"]
+  },
+  "MACR": {
+    "set_name": "Maximum Crisis",
+    "tcg_date": ["2017-05-04", "2017-04-29", "2017-06-08"]
+  },
+  "MAGO": {
+    "set_name": "Maximum Gold",
+    "tcg_date": ["2020-11-12"]
+  },
+  "MGED": {
+    "set_name": "Maximum Gold: El Dorado",
+    "tcg_date": ["2021-11-18"]
+  },
+  "MZMC": {
+    "set_name": "Maze of Machines",
+    "tcg_date": ["2027-03-19"]
+  },
+  "MAZE": {
+    "set_name": "Maze of Memories",
+    "tcg_date": ["2023-03-09"]
+  },
+  "MZMI": {
+    "set_name": "Maze of Millennia",
+    "tcg_date": ["2024-01-18"]
+  },
+  "MZMU": {
+    "set_name": "Maze of Muertos",
+    "tcg_date": ["2026-02-19"]
+  },
+  "MZTM": {
+    "set_name": "Maze of the Master",
+    "tcg_date": ["2025-03-13"]
+  },
+  "MP1": {
+    "set_name": "McDonald's Promotional Cards",
+    "tcg_date": ["2002-12-20"]
+  },
+  "MDP2": {
+    "set_name": "McDonald's Promotional Cards 2",
+    "tcg_date": ["2006-12-22"]
+  },
+  "MRD": {
+    "set_name": "Metal Raiders",
+    "tcg_date": ["2002-06-26", "2023-04-20"]
+  },
+  "MIL1": {
+    "set_name": "Millennium Pack",
+    "tcg_date": ["2016-04-14"]
+  },
+  "MOV": {
+    "set_name": "Movie Pack",
+    "tcg_date": ["2004-08-13"]
+  },
+  "MYFI": {
+    "set_name": "Mystic Fighters",
+    "tcg_date": ["2019-11-22"]
+  },
+  "NKC1": {
+    "set_name": "Nike collaboration cards",
+    "tcg_date": [null]
+  },
+  "NKRT": {
+    "set_name": "Noble Knights of the Round Table Box Set",
+    "tcg_date": ["2014-11-20"]
+  },
+  "NUMH": {
+    "set_name": "Number Hunters",
+    "tcg_date": ["2013-07-12"]
+  },
+  "SDOK": {
+    "set_name": "Onslaught of the Fire Kings Structure Deck",
+    "tcg_date": ["2013-02-08"]
+  },
+  "ORCS": {
+    "set_name": "Order of Chaos",
+    "tcg_date": ["2012-01-20", "2012-01-14", "2012-03-02"]
+  },
+  "OP01": {
+    "set_name": "OTS Tournament Pack 1",
+    "tcg_date": ["2016-03-18"]
+  },
+  "OP10": {
+    "set_name": "OTS Tournament Pack 10",
+    "tcg_date": ["2019-04-18"]
+  },
+  "OP11": {
+    "set_name": "OTS Tournament Pack 11",
+    "tcg_date": ["2019-08-15"]
+  },
+  "OP12": {
+    "set_name": "OTS Tournament Pack 12",
+    "tcg_date": ["2019-12-05"]
+  },
+  "OP13": {
+    "set_name": "OTS Tournament Pack 13",
+    "tcg_date": ["2020-06-15"]
+  },
+  "OP14": {
+    "set_name": "OTS Tournament Pack 14",
+    "tcg_date": ["2020-10-08"]
+  },
+  "OP15": {
+    "set_name": "OTS Tournament Pack 15",
+    "tcg_date": ["2021-02-17", "2021-02-18"]
+  },
+  "OP16": {
+    "set_name": "OTS Tournament Pack 16",
+    "tcg_date": ["2021-06-09"]
+  },
+  "OP17": {
+    "set_name": "OTS Tournament Pack 17",
+    "tcg_date": ["2021-10-13", "2021-10-14"]
+  },
+  "OP18": {
+    "set_name": "OTS Tournament Pack 18",
+    "tcg_date": ["2022-02-17"]
+  },
+  "OP19": {
+    "set_name": "OTS Tournament Pack 19",
+    "tcg_date": ["2022-06-15"]
+  },
+  "OP02": {
+    "set_name": "OTS Tournament Pack 2",
+    "tcg_date": ["2016-07-15"]
+  },
+  "OP20": {
+    "set_name": "OTS Tournament Pack 20",
+    "tcg_date": ["2022-10-20"]
+  },
+  "OP21": {
+    "set_name": "OTS Tournament Pack 21",
+    "tcg_date": ["2023-02-09"]
+  },
+  "OP22": {
+    "set_name": "OTS Tournament Pack 22",
+    "tcg_date": ["2023-07-19"]
+  },
+  "OP23": {
+    "set_name": "OTS Tournament Pack 23",
+    "tcg_date": ["2023-10-25"]
+  },
+  "OP24": {
+    "set_name": "OTS Tournament Pack 24",
+    "tcg_date": ["2024-02-14"]
+  },
+  "OP25": {
+    "set_name": "OTS Tournament Pack 25",
+    "tcg_date": ["2024-06-12"]
+  },
+  "OP26": {
+    "set_name": "OTS Tournament Pack 26",
+    "tcg_date": ["2024-10-17"]
+  },
+  "OP27": {
+    "set_name": "OTS Tournament Pack 27",
+    "tcg_date": ["2025-02-27"]
+  },
+  "OP28": {
+    "set_name": "OTS Tournament Pack 28",
+    "tcg_date": ["2025-06-18"]
+  },
+  "OP29": {
+    "set_name": "OTS Tournament Pack 29",
+    "tcg_date": ["2025-10-15"]
+  },
+  "OP03": {
+    "set_name": "OTS Tournament Pack 3",
+    "tcg_date": ["2016-11-17"]
+  },
+  "OP30": {
+    "set_name": "OTS Tournament Pack 30",
+    "tcg_date": ["2026-02-12"]
+  },
+  "OP04": {
+    "set_name": "OTS Tournament Pack 4",
+    "tcg_date": ["2017-04-06"]
+  },
+  "OP05": {
+    "set_name": "OTS Tournament Pack 5",
+    "tcg_date": ["2017-08-03"]
+  },
+  "OP06": {
+    "set_name": "OTS Tournament Pack 6",
+    "tcg_date": ["2017-12-07"]
+  },
+  "OP07": {
+    "set_name": "OTS Tournament Pack 7",
+    "tcg_date": ["2018-04-13"]
+  },
+  "OP08": {
+    "set_name": "OTS Tournament Pack 8",
+    "tcg_date": ["2018-08-17"]
+  },
+  "OP09": {
+    "set_name": "OTS Tournament Pack 9",
+    "tcg_date": ["2018-12-06"]
+  },
+  "SDPD": {
+    "set_name": "Pendulum Domination Structure Deck",
+    "tcg_date": ["2017-01-19"]
+  },
+  "PEVO": {
+    "set_name": "Pendulum Evolution",
+    "tcg_date": ["2017-06-22"]
+  },
+  "PTDN": {
+    "set_name": "Phantom Darkness",
+    "tcg_date": ["2008-02-13", "2008-01-26", "2008-03-12"]
+  },
+  "PHNI": {
+    "set_name": "Phantom Nightmare",
+    "tcg_date": ["2024-02-08"]
+  },
+  "PHRA": {
+    "set_name": "Phantom Rage",
+    "tcg_date": ["2020-11-05", "2020-10-31"]
+  },
+  "PHRE": {
+    "set_name": "Phantom Revenge",
+    "tcg_date": ["2025-12-04"]
+  },
+  "PT1": {
+    "set_name": "Pharaoh Tour 2005 promotional cards",
+    "tcg_date": ["2005-12-17"]
+  },
+  "PT02": {
+    "set_name": "Pharaoh Tour 2006 promotional cards",
+    "tcg_date": ["2006-10-28"]
+  },
+  "PT03": {
+    "set_name": "Pharaoh Tour 2007 promotional cards",
+    "tcg_date": ["2007-10-13"]
+  },
+  "PSV": {
+    "set_name": "Pharaoh's Servant",
+    "tcg_date": ["2002-10-20", "2023-04-20"]
+  },
+  "PGD": {
+    "set_name": "Pharaonic Guardian",
+    "tcg_date": ["2003-07-18"]
+  },
+  "PHHY": {
+    "set_name": "Photon Hypernova",
+    "tcg_date": ["2023-02-09"]
+  },
+  "PHSW": {
+    "set_name": "Photon Shockwave",
+    "tcg_date": ["2011-11-10", "2011-11-05"]
+  },
+  "POTD": {
+    "set_name": "Power of the Duelist",
+    "tcg_date": ["2006-08-16"]
+  },
+  "POTE": {
+    "set_name": "Power of the Elements",
+    "tcg_date": ["2022-08-04"]
+  },
+  "PRC1": {
+    "set_name": "Premium Collection Tin",
+    "tcg_date": ["2012-03-16"]
+  },
+  "PGLD": {
+    "set_name": "Premium Gold",
+    "tcg_date": ["2014-03-28"]
+  },
+  "PGL3": {
+    "set_name": "Premium Gold: Infinite Gold",
+    "tcg_date": ["2016-03-17"]
+  },
+  "PGL2": {
+    "set_name": "Premium Gold: Return of the Bling",
+    "tcg_date": ["2015-03-19"]
+  },
+  "PP01": {
+    "set_name": "Premium Pack (TCG)",
+    "tcg_date": ["2007-07-26"]
+  },
+  "PP02": {
+    "set_name": "Premium Pack 2 (TCG)",
+    "tcg_date": ["2008-07-31"]
+  },
+  "PRIO": {
+    "set_name": "Primal Origin",
+    "tcg_date": ["2014-05-16", "2014-01-01", "2014-05-10", "2014-06-12"]
+  },
+  "RA03": {
+    "set_name": "Quarter Century Bonanza",
+    "tcg_date": ["2024-11-07"]
+  },
+  "RA04": {
+    "set_name": "Quarter Century Stampede",
+    "tcg_date": ["2025-04-10"]
+  },
+  "RYMP": {
+    "set_name": "Ra Yellow Mega Pack",
+    "tcg_date": ["2012-02-17", "2012-06-12"]
+  },
+  "ROTA": {
+    "set_name": "Rage of the Abyss",
+    "tcg_date": ["2024-10-10"]
+  },
+  "RATE": {
+    "set_name": "Raging Tempest",
+    "tcg_date": ["2017-02-09", "2017-02-04", "2017-03-16"]
+  },
+  "RA05": {
+    "set_name": "Rarity Collection 5",
+    "tcg_date": ["2026-04-09"]
+  },
+  "SDLI": {
+    "set_name": "Realm of Light Structure Deck",
+    "tcg_date": ["2014-06-27"]
+  },
+  "SDRE": {
+    "set_name": "Realm of the Sea Emperor Structure Deck",
+    "tcg_date": ["2012-10-11"]
+  },
+  "RP01": {
+    "set_name": "Retro Pack",
+    "tcg_date": ["2008-07-08"]
+  },
+  "RP02": {
+    "set_name": "Retro Pack 2",
+    "tcg_date": ["2009-07-28"]
+  },
+  "REDU": {
+    "set_name": "Return of the Duelist",
+    "tcg_date": ["2012-08-24", "2012-08-18", "2012-09-21"]
+  },
+  "RDS": {
+    "set_name": "Rise of Destiny",
+    "tcg_date": ["2004-11-20", "2005-02-01"]
+  },
+  "SDRL": {
+    "set_name": "Rise of the Dragon Lords Structure Deck",
+    "tcg_date": ["2007-10-24"]
+  },
+  "ROTD": {
+    "set_name": "Rise of the Duelist",
+    "tcg_date": ["2020-08-06", "2020-08-01"]
+  },
+  "SR02": {
+    "set_name": "Rise of the True Dragons Structure Deck",
+    "tcg_date": ["2016-07-07"]
+  },
+  "RIRA": {
+    "set_name": "Rising Rampage",
+    "tcg_date": ["2019-07-26", "2019-07-20", "2019-09-12"]
+  },
+  "SDBE": {
+    "set_name": "Saga of Blue-Eyes White Dragon Structure Deck",
+    "tcg_date": ["2013-09-12"]
+  },
+  "SAAS": {
+    "set_name": "Samurai Assault",
+    "tcg_date": ["2011-12-06"]
+  },
+  "SDWA": {
+    "set_name": "Samurai Warlords Structure Deck",
+    "tcg_date": ["2012-06-21"]
+  },
+  "TKN1": {
+    "set_name": "San Diego Comic-Con promotional cards",
+    "tcg_date": ["2006-07-20"]
+  },
+  "SAST": {
+    "set_name": "Savage Strike",
+    "tcg_date": ["2019-01-31", "2019-01-26", "2019-03-07"]
+  },
+  "SESL": {
+    "set_name": "Secret Slayers",
+    "tcg_date": ["2020-04-03"]
+  },
+  "SECE": {
+    "set_name": "Secrets of Eternity",
+    "tcg_date": ["2015-01-15", "2015-01-10", "2015-02-26"]
+  },
+  "SOI": {
+    "set_name": "Shadow of Infinity",
+    "tcg_date": ["2006-02-18", "2006-04-01"]
+  },
+  "SHSP": {
+    "set_name": "Shadow Specters",
+    "tcg_date": ["2013-11-08", "2013-11-02", "2013-12-13"]
+  },
+  "SHVA": {
+    "set_name": "Shadows in Valhalla",
+    "tcg_date": ["2018-08-16"]
+  },
+  "SHVI": {
+    "set_name": "Shining Victories",
+    "tcg_date": ["2016-05-05", "2016-04-30", "2016-06-16"]
+  },
+  "SJC": {
+    "set_name": "Shonen Jump Championship 2004 Prize Card",
+    "tcg_date": ["2004-12-04", "2005-08-20", "2006-05-06"]
+  },
+  "SJCS": {
+    "set_name": "Shonen Jump Championship 2007 Prize Card A",
+    "tcg_date": ["2007-01-27", "2007-08-18", "2008-03-08", "2009-04-26"]
+  },
+  "JMPS": {
+    "set_name": "Shonen Jump Scholastic Edition Vol. 9, Issue 1 promotional card",
+    "tcg_date": [
+      "2011-01-01",
+      "2020-02-01",
+      "2016-07-01",
+      "2017-08-01",
+      "2018-09-01",
+      "2016-02-01",
+      "2017-01-01",
+      "2018-01-01",
+      "2019-01-01"
+    ]
+  },
+  "JMP": {
+    "set_name": "Shonen Jump Vol. 1, Issue 1 promotional card",
+    "tcg_date": ["2002-11-26", "2004-01-01", "2005-01-01", "2006-01-01", "2004-11-01", "2005-11-01", "2010-01-05"]
+  },
+  "SOFU": {
+    "set_name": "Soul Fusion",
+    "tcg_date": ["2018-10-18", "2018-10-13", "2018-12-06"]
+  },
+  "SOD": {
+    "set_name": "Soul of the Duelist",
+    "tcg_date": ["2004-10-01"]
+  },
+  "YS14": {
+    "set_name": "Space-Time Showdown Power-Up Pack",
+    "tcg_date": ["2014-07-10"]
+  },
+  "DEM5": {
+    "set_name": "Speed Duel Demo Deck",
+    "tcg_date": ["2019-06-08"]
+  },
+  "DEM6": {
+    "set_name": "Speed Duel Demo Deck 2020",
+    "tcg_date": ["2020-01-01"]
+  },
+  "SGX1": {
+    "set_name": "Speed Duel GX: Duel Academy Box",
+    "tcg_date": ["2022-03-17"]
+  },
+  "SGX3": {
+    "set_name": "Speed Duel GX: Duelists of Shadows",
+    "tcg_date": ["2023-03-30"]
+  },
+  "SGX2": {
+    "set_name": "Speed Duel GX: Midterm Paradox",
+    "tcg_date": ["2022-10-06"]
+  },
+  "SS01": {
+    "set_name": "Speed Duel Starter Decks: Destiny Masters",
+    "tcg_date": ["2019-01-24"]
+  },
+  "SS02": {
+    "set_name": "Speed Duel Starter Decks: Duelists of Tomorrow",
+    "tcg_date": ["2019-01-24"]
+  },
+  "SS04": {
+    "set_name": "Speed Duel Starter Decks: Match of the Millennium",
+    "tcg_date": ["2020-05-15"]
+  },
+  "SS05": {
+    "set_name": "Speed Duel Starter Decks: Twisted Nightmares",
+    "tcg_date": ["2020-05-15"]
+  },
+  "SS03": {
+    "set_name": "Speed Duel Starter Decks: Ultimate Predators",
+    "tcg_date": ["2019-08-01"]
+  },
+  "STP1": {
+    "set_name": "Speed Duel Tournament Pack 1",
+    "tcg_date": ["2019-04-18"]
+  },
+  "STP2": {
+    "set_name": "Speed Duel Tournament Pack 2",
+    "tcg_date": ["2019-10-10"]
+  },
+  "STP3": {
+    "set_name": "Speed Duel Tournament Pack 3",
+    "tcg_date": ["2022-03-24"]
+  },
+  "STP4": {
+    "set_name": "Speed Duel Tournament Pack 4",
+    "tcg_date": ["2022-09-29"]
+  },
+  "STP5": {
+    "set_name": "Speed Duel Tournament Pack 5",
+    "tcg_date": ["2023-03-09"]
+  },
+  "STP6": {
+    "set_name": "Speed Duel Tournament Pack 6",
+    "tcg_date": ["2023-09-06"]
+  },
+  "SBLS": {
+    "set_name": "Speed Duel: Arena of Lost Souls",
+    "tcg_date": ["2019-03-28"]
+  },
+  "SBAD": {
+    "set_name": "Speed Duel: Attack from the Deep",
+    "tcg_date": ["2019-05-30"]
+  },
+  "SBCB": {
+    "set_name": "Speed Duel: Battle City Box",
+    "tcg_date": ["2020-11-26"]
+  },
+  "SBSC": {
+    "set_name": "Speed Duel: Scars of Battle",
+    "tcg_date": ["2019-08-01"]
+  },
+  "SBC1": {
+    "set_name": "Speed Duel: Streets of Battle City",
+    "tcg_date": ["2023-08-24"]
+  },
+  "SBTK": {
+    "set_name": "Speed Duel: Trials of the Kingdom",
+    "tcg_date": ["2019-12-05", "2019-11-30"]
+  },
+  "SRL": {
+    "set_name": "Spell Ruler",
+    "tcg_date": ["2002-09-16", "2023-04-20"]
+  },
+  "SDSC": {
+    "set_name": "Spellcaster's Command Structure Deck",
+    "tcg_date": ["2009-03-31"]
+  },
+  "SPWA": {
+    "set_name": "Spirit Warriors",
+    "tcg_date": ["2017-11-16"]
+  },
+  "SP13": {
+    "set_name": "Star Pack 2013",
+    "tcg_date": ["2013-03-01"]
+  },
+  "SP14": {
+    "set_name": "Star Pack 2014",
+    "tcg_date": ["2014-02-21"]
+  },
+  "SP15": {
+    "set_name": "Star Pack ARC-V",
+    "tcg_date": ["2015-06-12"]
+  },
+  "SP17": {
+    "set_name": "Star Pack Battle Royal",
+    "tcg_date": ["2017-03-09"]
+  },
+  "SP18": {
+    "set_name": "Star Pack VRAINS",
+    "tcg_date": ["2018-03-29"]
+  },
+  "SOVR": {
+    "set_name": "Stardust Overdrive",
+    "tcg_date": ["2009-11-17", "2009-11-01", "2009-12-11"]
+  },
+  "STBL": {
+    "set_name": "Starstrike Blast",
+    "tcg_date": ["2010-11-11", "2010-11-06"]
+  },
+  "YSD": {
+    "set_name": "Starter Deck 2006",
+    "tcg_date": ["2006-03-23", "2006-03-01"]
+  },
+  "YS18": {
+    "set_name": "Starter Deck: Codebreaker",
+    "tcg_date": ["2018-07-12"]
+  },
+  "YS11": {
+    "set_name": "Starter Deck: Dawn of the Xyz",
+    "tcg_date": ["2011-07-08"]
+  },
+  "5DS3": {
+    "set_name": "Starter Deck: Duelist Toolbox",
+    "tcg_date": ["2010-05-28"]
+  },
+  "YSDJ": {
+    "set_name": "Starter Deck: Jaden Yuki",
+    "tcg_date": ["2007-07-25"]
+  },
+  "SDJ": {
+    "set_name": "Starter Deck: Joey",
+    "tcg_date": ["2003-03-30"]
+  },
+  "SDK": {
+    "set_name": "Starter Deck: Kaiba",
+    "tcg_date": ["2002-03-29"]
+  },
+  "SKE": {
+    "set_name": "Starter Deck: Kaiba Evolution",
+    "tcg_date": ["2004-03-01"]
+  },
+  "YSKR": {
+    "set_name": "Starter Deck: Kaiba Reloaded",
+    "tcg_date": ["2013-12-06"]
+  },
+  "YS17": {
+    "set_name": "Starter Deck: Link Strike",
+    "tcg_date": ["2017-07-20"]
+  },
+  "SDP": {
+    "set_name": "Starter Deck: Pegasus",
+    "tcg_date": ["2003-03-30"]
+  },
+  "YSDS": {
+    "set_name": "Starter Deck: Syrus Truesdale",
+    "tcg_date": ["2007-07-25"]
+  },
+  "YS12": {
+    "set_name": "Starter Deck: Xyz Symphony",
+    "tcg_date": ["2012-04-13"]
+  },
+  "5DS1": {
+    "set_name": "Starter Deck: Yu-Gi-Oh! 5D's",
+    "tcg_date": ["2008-08-05"]
+  },
+  "5DS2": {
+    "set_name": "Starter Deck: Yu-Gi-Oh! 5D's 2009",
+    "tcg_date": ["2009-06-09"]
+  },
+  "SDY": {
+    "set_name": "Starter Deck: Yugi",
+    "tcg_date": ["2002-03-29", "2001-01-01"]
+  },
+  "SYE": {
+    "set_name": "Starter Deck: Yugi Evolution",
+    "tcg_date": ["2004-03-01"]
+  },
+  "YSYR": {
+    "set_name": "Starter Deck: Yugi Reloaded",
+    "tcg_date": ["2013-12-06"]
+  },
+  "YS16": {
+    "set_name": "Starter Deck: Yuya",
+    "tcg_date": ["2016-05-26"]
+  },
+  "STOR": {
+    "set_name": "Storm of Ragnarok",
+    "tcg_date": ["2011-02-08", "2011-02-05", "2011-03-22"]
+  },
+  "STON": {
+    "set_name": "Strike of Neos",
+    "tcg_date": ["2007-02-28", "2007-02-24", "2007-03-14"]
+  },
+  "SDAZ": {
+    "set_name": "Structure Deck: Albaz Strike",
+    "tcg_date": ["2022-04-14"]
+  },
+  "SDBT": {
+    "set_name": "Structure Deck: Beware of Traptrix",
+    "tcg_date": ["2023-02-23"]
+  },
+  "SD3": {
+    "set_name": "Structure Deck: Blaze of Destruction",
+    "tcg_date": ["2005-05-09"]
+  },
+  "SDWD": {
+    "set_name": "Structure Deck: Blue-Eyes White Destiny",
+    "tcg_date": ["2025-02-13"]
+  },
+  "SDCS": {
+    "set_name": "Structure Deck: Cyber Strike",
+    "tcg_date": ["2021-10-14"]
+  },
+  "SDCL": {
+    "set_name": "Structure Deck: Cyberse Link",
+    "tcg_date": ["2017-11-02"]
+  },
+  "SR13": {
+    "set_name": "Structure Deck: Dark World",
+    "tcg_date": ["2022-12-01"]
+  },
+  "SD1": {
+    "set_name": "Structure Deck: Deluxe Edition",
+    "tcg_date": ["2005-01-01"]
+  },
+  "SD09": {
+    "set_name": "Structure Deck: Dinosaur's Rage",
+    "tcg_date": ["2006-10-20", "2006-10-25"]
+  },
+  "SR14": {
+    "set_name": "Structure Deck: Fire Kings",
+    "tcg_date": ["2023-12-07"]
+  },
+  "SDFC": {
+    "set_name": "Structure Deck: Freezing Chains",
+    "tcg_date": ["2021-02-18"]
+  },
+  "SD4": {
+    "set_name": "Structure Deck: Fury from the Deep",
+    "tcg_date": ["2005-05-09"]
+  },
+  "SD7": {
+    "set_name": "Structure Deck: Invincible Fortress",
+    "tcg_date": ["2006-05-15"]
+  },
+  "SR06": {
+    "set_name": "Structure Deck: Lair of Darkness",
+    "tcg_date": ["2018-04-19"]
+  },
+  "SDCB": {
+    "set_name": "Structure Deck: Legend of the Crystal Beasts",
+    "tcg_date": ["2022-09-29"]
+  },
+  "SD8": {
+    "set_name": "Structure Deck: Lord of the Storm",
+    "tcg_date": ["2006-07-12"]
+  },
+  "SD10": {
+    "set_name": "Structure Deck: Machine Re-Volt",
+    "tcg_date": ["2007-01-17"]
+  },
+  "SDMA": {
+    "set_name": "Structure Deck: Marik (TCG)",
+    "tcg_date": ["2010-10-15"]
+  },
+  "SR10": {
+    "set_name": "Structure Deck: Mechanized Madness",
+    "tcg_date": ["2020-04-16"]
+  },
+  "SR08": {
+    "set_name": "Structure Deck: Order of the Spellcasters",
+    "tcg_date": ["2019-04-19"]
+  },
+  "SDPL": {
+    "set_name": "Structure Deck: Powercode Link",
+    "tcg_date": ["2018-08-09"]
+  },
+  "SDRR": {
+    "set_name": "Structure Deck: Rokket Revolt",
+    "tcg_date": ["2019-08-15"]
+  },
+  "SDSA": {
+    "set_name": "Structure Deck: Sacred Beasts",
+    "tcg_date": ["2020-07-09"]
+  },
+  "SDKS": {
+    "set_name": "Structure Deck: Seto Kaiba",
+    "tcg_date": ["2016-10-20"]
+  },
+  "SDSH": {
+    "set_name": "Structure Deck: Shaddoll Showdown",
+    "tcg_date": ["2020-02-13"]
+  },
+  "SDSB": {
+    "set_name": "Structure Deck: Soulburner",
+    "tcg_date": ["2019-02-14"]
+  },
+  "SD6": {
+    "set_name": "Structure Deck: Spellcaster's Judgment",
+    "tcg_date": ["2006-01-18"]
+  },
+  "SDCH": {
+    "set_name": "Structure Deck: Spirit Charmers",
+    "tcg_date": ["2020-10-22"]
+  },
+  "SDCK": {
+    "set_name": "Structure Deck: The Crimson King",
+    "tcg_date": ["2023-09-21"]
+  },
+  "SD5": {
+    "set_name": "Structure Deck: Warrior's Triumph",
+    "tcg_date": ["2005-10-28"]
+  },
+  "SR05": {
+    "set_name": "Structure Deck: Wave of Light",
+    "tcg_date": ["2018-01-18"]
+  },
+  "SDMY": {
+    "set_name": "Structure Deck: Yugi Muto",
+    "tcg_date": ["2016-10-20"]
+  },
+  "SR07": {
+    "set_name": "Structure Deck: Zombie Horde",
+    "tcg_date": ["2018-11-01"]
+  },
+  "SD2": {
+    "set_name": "Structure Deck: Zombie Madness",
+    "tcg_date": ["2005-01-01"]
+  },
+  "YS13": {
+    "set_name": "Super Starter Power-Up Pack",
+    "tcg_date": ["2013-06-14"]
+  },
+  "SUDA": {
+    "set_name": "Supreme Darkness",
+    "tcg_date": ["2025-01-23"]
+  },
+  "SDSE": {
+    "set_name": "Synchron Extreme Structure Deck",
+    "tcg_date": ["2015-08-27"]
+  },
+  "TAEV": {
+    "set_name": "Tactical Evolution",
+    "tcg_date": ["2007-08-15", "2007-08-04", "2007-09-12"]
+  },
+  "TAMA": {
+    "set_name": "Tactical Masters",
+    "tcg_date": ["2022-08-25"]
+  },
+  "TYP1": {
+    "set_name": "THANK YOU PACK",
+    "tcg_date": ["2026-07-22"]
+  },
+  "CH02": {
+    "set_name": "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)",
+    "tcg_date": ["2026-01-22"]
+  },
+  "CH01": {
+    "set_name": "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
+    "tcg_date": ["2025-10-24"]
+  },
+  "SDDE": {
+    "set_name": "The Dark Emperor Structure Deck",
+    "tcg_date": ["2008-04-02"]
+  },
+  "TDIL": {
+    "set_name": "The Dark Illusion",
+    "tcg_date": ["2016-08-04", "2016-07-30", "2016-09-15"]
+  },
+  "TDGS": {
+    "set_name": "The Duelist Genesis",
+    "tcg_date": ["2008-09-02", "2008-08-09", "2008-10-07"]
+  },
+  "GRCR": {
+    "set_name": "The Grand Creators",
+    "tcg_date": ["2022-01-27"]
+  },
+  "INFO": {
+    "set_name": "The Infinite Forbidden",
+    "tcg_date": ["2024-07-18"]
+  },
+  "INCH": {
+    "set_name": "The Infinity Chasers",
+    "tcg_date": ["2019-03-21"]
+  },
+  "LART": {
+    "set_name": "The Lost Art Promotion (series)",
+    "tcg_date": [
+      "2024-02-14",
+      "2020-06-01",
+      "2020-09-15",
+      "2020-08-15",
+      "2020-07-15",
+      "2020-10-01",
+      "2020-01-11",
+      "2020-11-01",
+      "2020-10-10",
+      "2020-08-01",
+      "2020-12-01",
+      "2020-09-01",
+      "2021-01-01",
+      "2021-02-19",
+      "2021-03-15",
+      "2021-04-07",
+      "2021-05-05",
+      "2021-07-01",
+      "2021-08-01",
+      "2021-09-01",
+      "2021-10-01",
+      "2021-11-01",
+      "2021-12-01",
+      "2022-01-01",
+      "2022-07-15",
+      "2022-10-01",
+      "2023-09-04",
+      "2023-04-01",
+      "2023-05-01",
+      "2023-06-01",
+      "2023-08-01",
+      "2023-09-01",
+      "2024-01-01",
+      "2024-05-22",
+      "2024-06-19",
+      "2024-07-17",
+      "2024-12-18",
+      "2025-07-16",
+      "2025-08-20",
+      "2025-09-17",
+      "2025-10-15",
+      "2025-11-19",
+      "2025-12-17",
+      "2018-02-01",
+      "2018-03-01",
+      "2018-04-01",
+      "2018-05-01",
+      "2018-06-01",
+      "2018-07-01",
+      "2019-01-01",
+      "2019-02-01",
+      "2019-03-01",
+      "2019-06-01",
+      "2019-07-01",
+      "2019-08-01",
+      "2020-02-01",
+      "2020-03-01"
+    ]
+  },
+  "TLM": {
+    "set_name": "The Lost Millennium",
+    "tcg_date": ["2005-06-01", "2005-06-10"]
+  },
+  "NECH": {
+    "set_name": "The New Challengers",
+    "tcg_date": ["2014-11-06", "2014-11-01", "2014-12-04"]
+  },
+  "TBC1": {
+    "set_name": "The Pot Collection",
+    "tcg_date": ["2023-09-01"]
+  },
+  "THSF": {
+    "set_name": "The Secret Forces",
+    "tcg_date": ["2015-02-12"]
+  },
+  "TSHD": {
+    "set_name": "The Shining Darkness",
+    "tcg_date": ["2010-05-07", "2010-05-01"]
+  },
+  "TOCH": {
+    "set_name": "Toon Chaos",
+    "tcg_date": ["2020-06-18"]
+  },
+  "TP4": {
+    "set_name": "Tournament Pack 4",
+    "tcg_date": ["2003-10-01"]
+  },
+  "TP5": {
+    "set_name": "Tournament Pack 5",
+    "tcg_date": ["2004-11-01"]
+  },
+  "TP6": {
+    "set_name": "Tournament Pack 6",
+    "tcg_date": ["2005-06-01"]
+  },
+  "TP7": {
+    "set_name": "Tournament Pack 7",
+    "tcg_date": ["2005-11-01"]
+  },
+  "TP8": {
+    "set_name": "Tournament Pack 8",
+    "tcg_date": ["2006-04-28"]
+  },
+  "TP1": {
+    "set_name": "Tournament Pack: 1st Season",
+    "tcg_date": ["2002-09-01"]
+  },
+  "TP2": {
+    "set_name": "Tournament Pack: 2nd Season",
+    "tcg_date": ["2002-10-01"]
+  },
+  "TP3": {
+    "set_name": "Tournament Pack: 3rd Season",
+    "tcg_date": ["2003-03-01"]
+  },
+  "OPTP": {
+    "set_name": "Trials of the Pharaoh - Match of the Millennium & Twisted Nightmares promotional card",
+    "tcg_date": ["2020-08-01", "2020-11-26", "2020-01-01"]
+  },
+  "TU08": {
+    "set_name": "Turbo Pack: Booster Eight",
+    "tcg_date": ["2012-06-01"]
+  },
+  "TU05": {
+    "set_name": "Turbo Pack: Booster Five",
+    "tcg_date": ["2011-04-09"]
+  },
+  "TU04": {
+    "set_name": "Turbo Pack: Booster Four",
+    "tcg_date": ["2010-11-13"]
+  },
+  "TU01": {
+    "set_name": "Turbo Pack: Booster One",
+    "tcg_date": ["2009-08-15"]
+  },
+  "TU07": {
+    "set_name": "Turbo Pack: Booster Seven",
+    "tcg_date": ["2012-01-01"]
+  },
+  "TU06": {
+    "set_name": "Turbo Pack: Booster Six",
+    "tcg_date": ["2011-08-04"]
+  },
+  "TU03": {
+    "set_name": "Turbo Pack: Booster Three",
+    "tcg_date": ["2010-07-10"]
+  },
+  "TU02": {
+    "set_name": "Turbo Pack: Booster Two",
+    "tcg_date": ["2010-01-09"]
+  },
+  "TWED": {
+    "set_name": "Twilight Edition",
+    "tcg_date": ["2010-01-05"]
+  },
+  "UE02": {
+    "set_name": "Ultimate Edition 2",
+    "tcg_date": ["2006-11-11"]
+  },
+  "UP01": {
+    "set_name": "Ultimate Tournament Pack 1",
+    "tcg_date": ["2026-06-18"]
+  },
+  "UP02": {
+    "set_name": "Ultimate Tournament Pack 2",
+    "tcg_date": ["2026-11-05"]
+  },
+  "VASM": {
+    "set_name": "Valiant Smashers",
+    "tcg_date": ["2023-11-16"]
+  },
+  "WGRT": {
+    "set_name": "War of the Giants Reinforcements",
+    "tcg_date": ["2014-01-17"]
+  },
+  "BPW2": {
+    "set_name": "War of the Giants: Round 2",
+    "tcg_date": ["2014-01-17"]
+  },
+  "SDWS": {
+    "set_name": "Warriors' Strike Structure Deck",
+    "tcg_date": ["2009-10-23"]
+  },
+  "WISU": {
+    "set_name": "Wild Survivors",
+    "tcg_date": ["2023-06-01"]
+  },
+  "WIRA": {
+    "set_name": "Wing Raiders",
+    "tcg_date": ["2016-02-11"]
+  },
+  "WI26": {
+    "set_name": "Winner's Pack 2026-2027",
+    "tcg_date": ["2026-07-15"]
+  },
+  "WCPP": {
+    "set_name": "World Championship 2010 Card Pack",
+    "tcg_date": ["2010-08-14"]
+  },
+  "WP11": {
+    "set_name": "World Championship 2011 Card Pack",
+    "tcg_date": ["2011-08-01"]
+  },
+  "WSUP": {
+    "set_name": "World Superstars",
+    "tcg_date": ["2015-04-16"]
+  },
+  "XSPU": {
+    "set_name": "X-Saber Power-Up",
+    "tcg_date": ["2010-11-23"]
+  },
+  "MOV2": {
+    "set_name": "Yu-Gi-Oh! 3D Bonds Beyond Time DVD promotional card",
+    "tcg_date": ["2011-07-25", "2011-02-22"]
+  },
+  "YMP1": {
+    "set_name": "Yu-Gi-Oh! 3D Bonds Beyond Time Movie Pack",
+    "tcg_date": ["2011-02-22"]
+  },
+  "YDT1": {
+    "set_name": "Yu-Gi-Oh! 5D's Duel Transer promotional cards",
+    "tcg_date": ["2010-12-07"]
+  },
+  "WC09": {
+    "set_name": "Yu-Gi-Oh! 5D's Stardust Accelerator promotional cards",
+    "tcg_date": ["2009-05-19"]
+  },
+  "TF04": {
+    "set_name": "Yu-Gi-Oh! 5D's Tag Force 4 promotional cards",
+    "tcg_date": ["2009-11-17"]
+  },
+  "TF05": {
+    "set_name": "Yu-Gi-Oh! 5D's Tag Force 5 promotional cards",
+    "tcg_date": ["2010-10-26"]
+  },
+  "YF01": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 1 promotional card",
+    "tcg_date": ["2011-07-06"]
+  },
+  "YF02": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 2 promotional card",
+    "tcg_date": ["2012-02-07"]
+  },
+  "YF03": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 3 promotional card",
+    "tcg_date": ["2012-10-02"]
+  },
+  "YF04": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 4 promotional card",
+    "tcg_date": ["2013-04-02"]
+  },
+  "YF05": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 5 promotional card",
+    "tcg_date": ["2013-11-05"]
+  },
+  "YF06": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 6 promotional card",
+    "tcg_date": ["2014-09-02"]
+  },
+  "YF07": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 7 promotional card",
+    "tcg_date": ["2015-03-03"]
+  },
+  "YF08": {
+    "set_name": "Yu-Gi-Oh! 5D's volume 8 promotional card",
+    "tcg_date": ["2015-10-06"]
+  },
+  "YF09": {
+    "set_name": "Yu-Gi-Oh! 5D's Volume 9 promotional card",
+    "tcg_date": ["2016-04-05"]
+  },
+  "WB01": {
+    "set_name": "Yu-Gi-Oh! 5D's Wheelie Breakers Promotional Cards",
+    "tcg_date": ["2009-05-19"]
+  },
+  "WC10": {
+    "set_name": "Yu-Gi-Oh! 5D's World Championship 2010: Reverse of Arcadia promotional cards",
+    "tcg_date": ["2010-02-23"]
+  },
+  "WC11": {
+    "set_name": "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards",
+    "tcg_date": ["2011-05-10"]
+  },
+  "WC5": {
+    "set_name": "Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005 promotional cards",
+    "tcg_date": ["2005-02-15"]
+  },
+  "AC19": {
+    "set_name": "Yu-Gi-Oh! Advent Calendar",
+    "tcg_date": ["2019-09-26"]
+  },
+  "AC18": {
+    "set_name": "Yu-Gi-Oh! Advent Calendar (2018)",
+    "tcg_date": ["2018-10-25"]
+  },
+  "YA01": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 1 promotional card",
+    "tcg_date": ["2017-04-04"]
+  },
+  "YA02": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 2 promotional card",
+    "tcg_date": ["2017-09-05"]
+  },
+  "YA03": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 3 promotional card",
+    "tcg_date": ["2018-03-06"]
+  },
+  "YA04": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 4 promotional card",
+    "tcg_date": ["2018-11-06"]
+  },
+  "YA05": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 5 promotional card",
+    "tcg_date": ["2019-03-05"]
+  },
+  "YA06": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 6 promotional card",
+    "tcg_date": ["2019-09-03"]
+  },
+  "YA07": {
+    "set_name": "Yu-Gi-Oh! ARC-V Volume 7 promotional card",
+    "tcg_date": ["2020-06-02"]
+  },
+  "CMC": {
+    "set_name": "Yu-Gi-Oh! Capsule Monster Coliseum promotional cards",
+    "tcg_date": ["2004-11-26"]
+  },
+  "YCSW": {
+    "set_name": "Yu-Gi-Oh! Championship Series 2010 Prize Cards",
+    "tcg_date": [
+      "2010-05-16",
+      "2011-08-07",
+      "2012-09-01",
+      "2013-09-01",
+      "2014-09-07",
+      "2015-08-30",
+      "2016-08-28",
+      "2017-08-27",
+      "2018-09-22",
+      "2019-08-25",
+      "2022-10-16",
+      "2023-10-01"
+    ]
+  },
+  "25YC": {
+    "set_name": "Yu-Gi-Oh! Championship Series 2025 prize cards",
+    "tcg_date": ["2025-07-27"]
+  },
+  "DDS": {
+    "set_name": "Yu-Gi-Oh! Dark Duel Stories promotional cards",
+    "tcg_date": ["2002-03-19"]
+  },
+  "YDPR": {
+    "set_name": "Yu-Gi-Oh! Day April 2019 promotional card",
+    "tcg_date": ["2019-04-06"]
+  },
+  "DBT": {
+    "set_name": "Yu-Gi-Oh! Destiny Board Traveler promotional cards",
+    "tcg_date": ["2004-10-26"]
+  },
+  "ROD": {
+    "set_name": "Yu-Gi-Oh! Double Pack promotional cards",
+    "tcg_date": ["2006-02-22", "2004-06-29"]
+  },
+  "EHC1": {
+    "set_name": "Yu-Gi-Oh! Elemental Hero Collection 1",
+    "tcg_date": ["2007-11-13"]
+  },
+  "EHC2": {
+    "set_name": "Yu-Gi-Oh! Elemental Hero Collection 2",
+    "tcg_date": ["2007-11-13"]
+  },
+  "FMR": {
+    "set_name": "Yu-Gi-Oh! Forbidden Memories promotional cards",
+    "tcg_date": ["2002-11-25"]
+  },
+  "YDB1": {
+    "set_name": "Yu-Gi-Oh! GX Card Almanac promotional cards",
+    "tcg_date": ["2007-11-30"]
+  },
+  "GX1": {
+    "set_name": "Yu-Gi-Oh! GX Duel Academy promotional cards",
+    "tcg_date": ["2006-01-10"]
+  },
+  "GSE": {
+    "set_name": "Yu-Gi-Oh! GX Special Edition",
+    "tcg_date": ["2006-04-01"]
+  },
+  "GX03": {
+    "set_name": "Yu-Gi-Oh! GX Spirit Caller promotional cards",
+    "tcg_date": ["2007-01-02"]
+  },
+  "GX04": {
+    "set_name": "Yu-Gi-Oh! GX Tag Force 2 promotional cards",
+    "tcg_date": ["2007-09-18"]
+  },
+  "GX06": {
+    "set_name": "Yu-Gi-Oh! GX Tag Force 3 promotional cards",
+    "tcg_date": ["2008-11-28"]
+  },
+  "GX05": {
+    "set_name": "Yu-Gi-Oh! GX Tag Force Evolution promotional cards",
+    "tcg_date": ["2007-12-07"]
+  },
+  "GX02": {
+    "set_name": "Yu-Gi-Oh! GX Tag Force promotional cards",
+    "tcg_date": ["2006-11-16"]
+  },
+  "UBP1": {
+    "set_name": "Yu-Gi-Oh! GX Ultimate Beginner's Pack",
+    "tcg_date": ["2006-07-19"]
+  },
+  "YG01": {
+    "set_name": "Yu-Gi-Oh! GX Volume 1 promotional card",
+    "tcg_date": ["2007-11-06"]
+  },
+  "YG02": {
+    "set_name": "Yu-Gi-Oh! GX Volume 2 promotional card",
+    "tcg_date": ["2008-11-04"]
+  },
+  "YG03": {
+    "set_name": "Yu-Gi-Oh! GX Volume 3 promotional card",
+    "tcg_date": ["2009-06-02"]
+  },
+  "YG04": {
+    "set_name": "Yu-Gi-Oh! GX Volume 4 promotional card",
+    "tcg_date": ["2010-01-05"]
+  },
+  "YG05": {
+    "set_name": "Yu-Gi-Oh! GX Volume 5 promotional card",
+    "tcg_date": ["2010-10-05"]
+  },
+  "YG06": {
+    "set_name": "Yu-Gi-Oh! GX Volume 6 promotional card",
+    "tcg_date": ["2011-03-01"]
+  },
+  "YG07": {
+    "set_name": "Yu-Gi-Oh! GX Volume 7 promotional card",
+    "tcg_date": ["2011-08-18"]
+  },
+  "YG08": {
+    "set_name": "Yu-Gi-Oh! GX Volume 8 promotional card",
+    "tcg_date": ["2012-01-03"]
+  },
+  "YG09": {
+    "set_name": "Yu-Gi-Oh! GX Volume 9 promotional card",
+    "tcg_date": ["2011-08-07"]
+  },
+  "LOD2": {
+    "set_name": "Yu-Gi-Oh! Legacy of the Duelist: Link Evolution promotional cards",
+    "tcg_date": ["2019-08-20"]
+  },
+  "NTR": {
+    "set_name": "Yu-Gi-Oh! Nightmare Troubadour promotional cards",
+    "tcg_date": ["2005-08-30"]
+  },
+  "PCJ": {
+    "set_name": "Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards",
+    "tcg_date": ["2004-06-29"]
+  },
+  "PCK": {
+    "set_name": "Yu-Gi-Oh! Power of Chaos: Kaiba the Revenge promotional cards",
+    "tcg_date": ["2004-04-06"]
+  },
+  "PCY": {
+    "set_name": "Yu-Gi-Oh! Power of Chaos: Yugi the Destiny Limited Collector's Edition",
+    "tcg_date": ["2003-11-18"]
+  },
+  "YR01": {
+    "set_name": "Yu-Gi-Oh! R Volume 1 promotional card",
+    "tcg_date": ["2009-06-10", "2010-02-02"]
+  },
+  "YR04": {
+    "set_name": "Yu-Gi-Oh! R Volume 4 promotional card",
+    "tcg_date": ["2010-04-29"]
+  },
+  "YR05": {
+    "set_name": "Yu-Gi-Oh! R Volume 5 promotional card",
+    "tcg_date": ["2010-06-02"]
+  },
+  "21CC": {
+    "set_name": "Yu-Gi-Oh! TCG Remote Duel Extravaganza participation card",
+    "tcg_date": ["2021-05-22"]
+  },
+  "MVPC": {
+    "set_name": "Yu-Gi-Oh! The Dark Side of Dimensions Blu-ray & DVD promotional card",
+    "tcg_date": ["2017-05-29", "2017-01-27"]
+  },
+  "MVP1": {
+    "set_name": "Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack",
+    "tcg_date": ["2016-07-21", "2020-01-23", "2018-09-07", "2017-01-12"]
+  },
+  "DOD": {
+    "set_name": "Yu-Gi-Oh! The Dawn of Destiny promotional cards",
+    "tcg_date": ["2004-03-23"]
+  },
+  "DOR": {
+    "set_name": "Yu-Gi-Oh! The Duelists of the Roses promotional cards",
+    "tcg_date": ["2003-02-16"]
+  },
+  "EDS": {
+    "set_name": "Yu-Gi-Oh! The Eternal Duelist Soul promotional cards",
+    "tcg_date": ["2002-10-15"]
+  },
+  "TFK": {
+    "set_name": "Yu-Gi-Oh! The Falsebound Kingdom promotional cards",
+    "tcg_date": ["2003-11-04"]
+  },
+  "TSC": {
+    "set_name": "Yu-Gi-Oh! The Sacred Cards promotional cards",
+    "tcg_date": ["2003-11-04"]
+  },
+  "EM1": {
+    "set_name": "Yu-Gi-Oh! Trading Card Game Tour 2004 promotional card",
+    "tcg_date": ["2004-06-19"]
+  },
+  "WC6": {
+    "set_name": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006 promotional cards",
+    "tcg_date": ["2006-03-14"]
+  },
+  "WCS": {
+    "set_name": "Yu-Gi-Oh! World Championship 2004 prize cards",
+    "tcg_date": ["2004-07-25", "2005-08-07"]
+  },
+  "WCPS": {
+    "set_name": "Yu-Gi-Oh! World Championship 2006 prize cards",
+    "tcg_date": ["2006-07-02", "2007-07-28"]
+  },
+  "WC07": {
+    "set_name": "Yu-Gi-Oh! World Championship 2007 promotional cards",
+    "tcg_date": ["2007-03-20"]
+  },
+  "WC08": {
+    "set_name": "Yu-Gi-Oh! World Championship 2008 promotional cards",
+    "tcg_date": ["2007-12-04"]
+  },
+  "WQ11": {
+    "set_name": "Yu-Gi-Oh! World Championship Qualifier National Championships 2011 prize cards",
+    "tcg_date": ["2011-05-01"]
+  },
+  "WC4": {
+    "set_name": "Yu-Gi-Oh! World Championship Tournament 2004 promotional cards",
+    "tcg_date": ["2004-02-10"]
+  },
+  "SDD": {
+    "set_name": "Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel promotional cards",
+    "tcg_date": ["2003-04-15"]
+  },
+  "YZ01": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 1 promotional card",
+    "tcg_date": ["2012-06-05"]
+  },
+  "YZ02": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 2 promotional card",
+    "tcg_date": ["2012-12-04"]
+  },
+  "YZ03": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 3 promotional card",
+    "tcg_date": ["2013-06-04"]
+  },
+  "YZ04": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 4 promotional card",
+    "tcg_date": ["2014-01-07"]
+  },
+  "YZ05": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 5 promotional card",
+    "tcg_date": ["2014-07-01"]
+  },
+  "YZ06": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 6 promotional card",
+    "tcg_date": ["2015-02-03"]
+  },
+  "YZ07": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 7 promotional card",
+    "tcg_date": ["2015-09-01"]
+  },
+  "YZ08": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 8 promotional card",
+    "tcg_date": ["2016-03-01"]
+  },
+  "YZ09": {
+    "set_name": "Yu-Gi-Oh! ZEXAL Volume 9 promotional card",
+    "tcg_date": ["2016-09-06"]
+  },
+  "ZDC1": {
+    "set_name": "Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards",
+    "tcg_date": ["2014-06-26"]
+  },
+  "YUCB": {
+    "set_name": "Yugi's Collector Box",
+    "tcg_date": ["2017-09-15"]
+  },
+  "YGLD": {
+    "set_name": "Yugi's Legendary Decks",
+    "tcg_date": ["2015-11-12"]
+  },
+  "ZTIN": {
+    "set_name": "Zexal Collection Tin",
+    "tcg_date": ["2013-03-07"]
+  },
+  "SDZW": {
+    "set_name": "Zombie World Structure Deck",
+    "tcg_date": ["2008-10-21"]
+  }
+}
