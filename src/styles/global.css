@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Oxanium:wght@200;300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+/* design tokens */
+@theme {
+  --color-primary: #171717;
+  --color-secondary: #fafafa;
+  --color-soft-shadow: #e3e3e3;
+  --breakpoint-mobile: 480px;
+  --radius-box: 2px;
+  --radius-card: 4px;
+  --spacing-touch: 4px;
+  --spacing-base: 16px;
+  --spacing-medium: 24px;
+  --spacing-section: 180px;
+  --spacing-mobile: 480px;
+  --font-oxanium: "Oxanium", sans-serif;
+}
+
+/* utilities */
+@utility empty-placeholder {
+  @apply opacity-40 hover:opacity-70 transition-opacity;
+}
+@utility hoverable {
+  @apply cursor-pointer hover:bg-soft-shadow/35;
+}
+@utility hoverable-reverse {
+  @apply cursor-pointer hover:bg-primary;
+}
+
+/* custom variants */
+@custom-variant theme-reverse (&:where([data-theme="reverse"]));
+
+/* global styles */
+@layer base {
+  .card {
+    @apply rounded-card bg-secondary max-mobile:w-full p-base;
+  }
+  .button {
+    @apply w-full h-10 bg-white border-2 border-primary text-primary rounded-box font-bold hoverable;
+
+    @variant theme-reverse {
+      @apply bg-primary text-secondary hoverable-reverse;
+    }
+  }
+}
+
+/* individual components */
+@layer components {
+}

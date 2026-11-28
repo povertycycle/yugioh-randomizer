@@ -1,26 +1,27 @@
-import { Randomizer, SectionType } from "@/interfaces/interfaces";
+import { Section, SectionType } from "@/interfaces/interfaces";
 import {
+  makeDateComparator,
   makeExactTextComparator,
-  makeNameComparator,
   makeNumberComparator,
+  makePriceComparator,
+  makeTextComparator,
   makeTypeComparator,
   makeTypelineComparator,
 } from "./comparators";
 
-type Requirements = Randomizer["requirements"];
-type ReqComparators = Partial<Record<keyof Requirements, (card: Card) => boolean>>;
-type RandoComparators = {
-  quantity: number;
-  requirements: ReqComparators;
-};
+type Requirements = Section["requirements"];
+type Comparator = Partial<Record<keyof Requirements, (card: Card) => boolean>>;
 
-function getReqsComparator(
+/**
+ * primary comparator
+ */
+export function getRequirementsComparator(
   sectionType: SectionType,
-  { text, archetype, type, atk, def, level, scale, attribute, typeLines }: Requirements
-): ReqComparators {
-  const comparator: ReqComparators = {};
+  { text, archetype, type, atk, def, level, scale, attribute, typeLines, priceRange, dateRange }: Requirements
+): Comparator {
+  const comparator: Comparator = {};
 
-  if (!!text) comparator.text = makeNameComparator(text);
+  if (!!text) comparator.text = makeTextComparator(text);
   if (!!type) comparator.type = makeTypeComparator(sectionType, type);
   if (!!typeLines) comparator.typeLines = makeTypelineComparator(typeLines);
   if (!!archetype) comparator.archetype = makeExactTextComparator("archetype", archetype);
@@ -29,25 +30,15 @@ function getReqsComparator(
   if (!!scale) comparator.scale = makeNumberComparator("scale", ...scale);
   if (!!atk) comparator.atk = makeNumberComparator("atk", ...atk);
   if (!!def) comparator.def = makeNumberComparator("def", ...def);
+  if (!!priceRange) comparator.priceRange = makePriceComparator(priceRange);
+  if (!!dateRange) comparator.dateRange = makeDateComparator(dateRange);
 
   return comparator;
-}
-
-export function getRandomizerComparator(type: SectionType, { quantity, requirements }: Randomizer): RandoComparators {
-  return {
-    quantity,
-    requirements: getReqsComparator(type, requirements),
-  };
 }
 
 /**
  * utilities
  */
 export function hasReachedLimit(deck: Card[], card: Card, limit: number = 3): boolean {
-  return deck.filter((c) => c.name === card.name).length >= limit;
-}
-
-export function getPriceRange(card: Card): [number, number] {
-  const prices = Object.values(card.card_prices);
-  return [Math.min(...prices), Math.max(...prices)];
+  return deck.filter((c) => c.id === card.id).length >= limit;
 }

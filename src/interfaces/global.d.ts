@@ -1,3 +1,6 @@
+/**
+ * base
+ */
 interface Card {
   id: number;
   name: string;
@@ -7,6 +10,7 @@ interface Card {
   desc: string;
   race: string;
   card_prices: CardPrices;
+  card_sets?: string[];
   archetype?: string;
   banlist_info?: BanlistInfo;
   typeline?: string[];
@@ -16,8 +20,6 @@ interface Card {
   attribute?: string;
   linkval?: number;
   linkmarkers?: string[];
-  pend_desc?: string;
-  monster_desc?: string;
   scale?: number;
 }
 
@@ -35,11 +37,16 @@ interface CardPrices {
   coolstuffinc_price: string;
 }
 
-type Deck = Card[];
-
+/**
+ * json
+ */
 type APIData = {
   cards: Card[];
   version: string;
 };
 
+/**
+ * randomizer logistics
+ */
+type Deck = Card[];
 type Comparator = "equal" | "less" | "greater" | "equal-less" | "equal-greater";

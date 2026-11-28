@@ -1,62 +1,49 @@
-import { Randomizer, RandomizerSections, Section } from "@/interfaces/interfaces";
-import { useState } from "react";
-import { DeckDisplay } from "./deck/DeckDisplay";
-import { SectionDisplay } from "./section/SectionDisplay";
+import { GroupedDeck, Randomizer, Section } from "@/interfaces/interfaces";
 import { MainContext } from "@/stores/useMain";
 import { generateDeck } from "@/utils/executors";
+import { useState } from "react";
+import "remixicon/fonts/remixicon.css";
+import "../styles/global.css";
+import { DeckDisplay } from "./deck/DeckDisplay";
+import { SectionDisplay } from "./section/SectionDisplay";
 
 export const Main = () => {
   /**
    * deck compositions
    */
-  const [sections, setSections] = useState<RandomizerSections>([]);
-  const [deck, setDeck] = useState<Deck | null>(null);
+  const [sections, setSections] = useState<Randomizer>([]);
+  const [deck, setDeck] = useState<GroupedDeck | null>(null);
 
+  /**
+   * crud
+   */
   const addSection = (section: Section) => setSections((prev) => [...prev, section]);
   const deleteSection = (id: string) => setSections((prev) => prev.filter((section) => id !== section.id));
-  const addRandomizer = (id: string, randomizer: Randomizer) =>
-    setSections((prev) =>
-      prev.map((section) =>
-        section.id === id ? { ...section, randomizers: [...section.randomizers, randomizer] } : section
-      )
-    );
-  const deleteRandomizer = (id: string, index: number) =>
-    setSections((prev) =>
-      prev.map((section) =>
-        section.id === id ? { ...section, randomizers: section.randomizers.filter((_, i) => i !== index) } : section
-      )
-    );
-  const updateRandomizer = (sectionId: string, randomizer: Randomizer) =>
-    setSections((prev) =>
-      prev.map((section) =>
-        section.id === sectionId
-          ? { ...section, randomizers: section.randomizers.map((r) => (r.id !== randomizer.id ? r : randomizer)) }
-          : section
-      )
-    );
+  const updateSection = (id: string, updatedSection: Section) =>
+    setSections((prev) => prev.map((section) => (section.id === id ? updatedSection : section)));
+
+  /**
+   * deck crud
+   */
+  const randomize = () => setDeck(generateDeck(sections));
   const resetDeck = () => setDeck(null);
-  const randomize = () => {
-    setDeck(generateDeck(sections));
+
+  const ctxValue = {
+    sections,
+    deck,
+    addSection,
+    deleteSection,
+    updateSection,
+    resetDeck,
+    randomize,
   };
 
   return (
-    <MainContext.Provider
-      value={{
-        sections,
-        deck,
-        addSection,
-        deleteSection,
-        addRandomizer,
-        deleteRandomizer,
-        updateRandomizer,
-        resetDeck,
-        randomize,
-      }}
-    >
-      <div className="w-screen h-dvh flex gap-4 bg-[#e3e3e3]">
+    <div className="w-screen h-dvh flex max-sm:flex-col-reverse gap-medium p-medium bg-primary font-oxanium">
+      <MainContext.Provider value={ctxValue}>
         <DeckDisplay />
         <SectionDisplay />
-      </div>
-    </MainContext.Provider>
+      </MainContext.Provider>
+    </div>
   );
 };

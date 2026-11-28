@@ -1,54 +1,55 @@
-import {
-  archetypeList,
-  cardTypeLines,
-  monsterAttributes,
-  randomizerCategories,
-  typeOptions,
-} from "@/constants/constants";
-import { Randomizer } from "@/interfaces/interfaces";
+import { InputNumber } from "@/components/input/InputNumber";
+import { InputText } from "@/components/input/InputText";
+import { archetypeList, cardTypeLines, monsterAttributes, typeOptions } from "@/constants/constants";
+import { Section } from "@/interfaces/interfaces";
 import { MainContext } from "@/stores/useMain";
 import { useContext, useState } from "react";
+import styles from "./edit-mode.module.css";
 
 interface EditModeProps {
-  initialValue: Randomizer;
-  sectionId: string;
-  type: (typeof randomizerCategories)[number];
-  closeEditor: () => void;
+  initialValue: Section;
 }
 
-export const EditMode = ({ initialValue, type, sectionId, closeEditor }: EditModeProps) => {
-  const [payload, setPayload] = useState<Randomizer>(initialValue);
-  const { updateRandomizer } = useContext(MainContext);
+export const EditMode = ({ initialValue }: EditModeProps) => {
+  const type = initialValue.type;
+  const [payload, setPayload] = useState<Section>({
+    ...initialValue,
+    requirements: {
+      ...initialValue.requirements,
+      type: typeOptions[type],
+      dateRange: [new Date(2004, 1), new Date(2008, 1)],
+    },
+  });
 
-  const handleSave = () => {
-    updateRandomizer(sectionId, payload);
-    closeEditor();
-  };
+  /**
+   * save
+   */
+  const { updateSection } = useContext(MainContext);
+  const handleSave = () => updateSection(initialValue.id, payload);
+
+  /**
+   * setters
+   */
+  const handleQuantityChange = (value: number) => setPayload((prev) => ({ ...prev, quantity: value }));
+  const handleTextChange = (value: string) =>
+    setPayload((prev) => ({ ...prev, requirements: { ...prev.requirements, text: value } }));
+  const handleNumberChange = (key: keyof Section["requirements"]) => (value: number) =>
+    setPayload((prev) => ({ ...prev, requirements: { ...prev.requirements, [key]: value } }));
 
   return (
-    <div className="w-full flex flex-col gap-4">
-      <div>
-        <label>qty</label>
-        <input
-          className="w-full border border-black"
-          value={payload.quantity ?? 0}
-          onChange={(e) =>
-            setPayload((prev) => ({ ...prev, quantity: parseInt(e.target.value.replace(/[^0-9]/g, "")) }))
-          }
-        />
+    <div className={styles.container}>
+      <div className="flex gap-2 items-center">
+        <label>
+          <i className="ri-archive-stack-line" />
+        </label>
+        <InputNumber value={payload.quantity} onChange={handleQuantityChange} />
       </div>
       <div>
-        <label>text</label>
-        <input
-          className="w-full border border-black"
-          value={payload.requirements.text ?? ""}
-          onChange={(e) =>
-            setPayload((prev) => ({ ...prev, requirements: { ...prev.requirements, text: e.target.value } }))
-          }
-        />
+        <label>Text</label>
+        <InputText value={payload.requirements.text} onChange={handleTextChange} />
       </div>
       <div>
-        <label>archetype</label>
+        <label>Archetype</label>
         <select
           name="archetype"
           onChange={(e) =>
@@ -63,7 +64,7 @@ export const EditMode = ({ initialValue, type, sectionId, closeEditor }: EditMod
         </select>
       </div>
       <div>
-        <label>type</label>
+        <label>Type</label>
         <select
           name="type"
           multiple
@@ -80,7 +81,6 @@ export const EditMode = ({ initialValue, type, sectionId, closeEditor }: EditMod
           ))}
         </select>
       </div>
-
       {(type === "monster" || type === "extra") && (
         <>
           <div>

@@ -1,11 +1,9 @@
-import { cardTypeLines, monsterAttributes, randomizerCategories } from "@/constants/constants";
+import { sectionCategories } from "@/constants/constants";
 
 /**
  * options
  */
-export type ValidAttributes = (typeof monsterAttributes)[number];
-export type ValidCardType = (typeof cardTypeLines)[number];
-export type RandomizerCategory = (typeof randomizerCategories)[number];
+export type RandomizerCategory = (typeof sectionCategories)[number];
 
 /**
  * base requirements
@@ -13,32 +11,28 @@ export type RandomizerCategory = (typeof randomizerCategories)[number];
 interface Requirements {
   text: string;
   archetype: string;
+  attribute: string;
+  typeLines: string[]; // only in monsters
   type: string[];
   level: [number, Comparator];
   scale: [number, Comparator];
   atk: [number, Comparator];
   def: [number, Comparator];
-  attribute: ValidAttributes;
-  typeLines: ValidCardType[]; // only in monsters
+  priceRange: [number, number];
+  dateRange: [Date, Date];
   // name: string;
   // description: string;
-  // price: [number, Comparator];
 }
 
 /**
  * actual randomizer type
  */
-export interface Randomizer {
+export type SectionType = RandomizerCategory;
+export interface Section {
   id: string;
   quantity: number;
+  type: SectionType;
   requirements: Partial<Requirements>;
 }
-
-export type SectionType = (typeof randomizerCategories)[number];
-export type Section = {
-  id: string;
-  type: SectionType;
-  randomizers: Randomizer[];
-};
-
-export type RandomizerSections = Section[];
+export type Randomizer = Section[];
+export type GroupedDeck = Record<SectionType, Card[]>;
