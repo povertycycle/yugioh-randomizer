@@ -5,7 +5,7 @@ import { MainContext } from "@/stores/useMain";
 import { useContext } from "react";
 
 const defaultRequirements = (type: keyof typeof typeOptions) => ({
-  type: typeOptions[type],
+  types: typeOptions[type],
 });
 
 export const AddSection = () => {
