@@ -17,12 +17,12 @@ type Comparator = Partial<Record<keyof Requirements, (card: Card) => boolean>>;
  */
 export function getRequirementsComparator(
   sectionType: SectionType,
-  { text, archetype, type, atk, def, level, scale, attribute, typeLines, priceRange, dateRange }: Requirements
+  { text, archetype, types, atk, def, level, scale, attribute, typeLines, priceRange, dateRange }: Requirements
 ): Comparator {
   const comparator: Comparator = {};
 
   if (!!text) comparator.text = makeTextComparator(text);
-  if (!!type) comparator.type = makeTypeComparator(sectionType, type);
+  if (!!types) comparator.types = makeTypeComparator(sectionType, types);
   if (!!typeLines) comparator.typeLines = makeTypelineComparator(typeLines);
   if (!!archetype) comparator.archetype = makeExactTextComparator("archetype", archetype);
   if (!!attribute) comparator.attribute = makeExactTextComparator("attribute", attribute);
