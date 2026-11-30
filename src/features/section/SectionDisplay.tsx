@@ -2,21 +2,28 @@ import { MainContext } from "@/stores/useMain";
 import { useContext } from "react";
 import { AddSection } from "./components/add/AddSection";
 import { Randomizer } from "./components/randomizer/Randomizer";
+import { Header } from "./header/Header";
 
 export const SectionDisplay = () => {
-  const { sections, randomize } = useContext(MainContext);
+  const { sections, randomize, resetDeck } = useContext(MainContext);
 
   return (
-    <div className="h-full flex flex-col min-w-mobile card gap-base">
-      <AddSection />
-      <div className="w-full gap-base flex flex-col overflow-y-auto sleek-scroll">
+    <div className="w-full h-randomizer shrink-0 card flex flex-col gap-medium">
+      <Header />
+      <div className="w-full h-full flex gap-medium overflow-x-auto">
         {sections.map((props) => (
           <Randomizer key={props.id} {...props} />
         ))}
       </div>
-      <button data-theme="reverse" className="button mt-auto" onClick={randomize}>
-        Generate Deck
-      </button>
+      <div className="flex gap-base">
+        <AddSection />
+        <button data-theme="red" className="ml-auto button" onClick={resetDeck}>
+          Reset Deck
+        </button>
+        <button data-theme="reverse" className="button" onClick={randomize}>
+          Generate Deck
+        </button>
+      </div>
     </div>
   );
 };

@@ -49,10 +49,16 @@ const Toast: React.FC<ToastProps> = ({ data, duration = 5000, remove }) => {
   }, [duration, remove]);
 
   return createPortal(
-    <div ref={ref} className={`${styles.toast} ${styles.container}`}>
-      <div data-color={data.type} className={styles.wrapper}>
-        <span>{data.message}</span>
-        <button onClick={remove}>
+    <div
+      ref={ref}
+      className={`${styles.toast} translate-y-4 -translate-x-1/2 transition-transform fixed top-0 left-1/2 z-1000`}
+    >
+      <div
+        data-color={data.type}
+        className='data-[color="normal"]:green-scheme bg-white shadow-lg p-0 h-10 flex items-center card'
+      >
+        <span className="pl-base pt-0.5">{data.message}</span>
+        <button onClick={remove} className="h-full aspect-square flex items-center justify-center">
           <i className="ri-close-line" />
         </button>
       </div>

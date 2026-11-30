@@ -1,8 +1,7 @@
-import { useContext } from "react";
-import styles from "./toolbar.module.css";
-import { MainContext } from "@/stores/useMain";
-import { downloadBlob, formatDeckYdk } from "../../utils";
 import useToast from "@/components/toast/Toast";
+import { MainContext } from "@/stores/useMain";
+import { useContext } from "react";
+import { downloadBlob, formatDeckYdk } from "../../utils";
 
 export const Toolbar = () => {
   const { toast, Toast } = useToast();
@@ -25,11 +24,8 @@ export const Toolbar = () => {
   };
 
   return (
-    <div className={styles.container}>
+    <div className="flex gap-base">
       {Toast}
-      <button className="button" onClick={resetDeck}>
-        Reset Deck
-      </button>
       <button className="button" onClick={downloadYdk}>
         <i className="ri-file-download-line" /> .ydk
       </button>

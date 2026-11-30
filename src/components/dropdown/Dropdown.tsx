@@ -37,9 +37,9 @@ const Menu: React.FC<HTMLAttributes<HTMLDivElement>> = ({ children, className, s
       <div
         style={style}
         {...restProps}
-        className={`absolute z-50 rounded-box w-full flex flex-col overflow-hidden ${className}`}
+        className={`absolute z-50 w-full flex flex-col overflow-y-auto border border-primary ${className}`}
       >
-        <div className="flex flex-col w-full relative z-1 py-2 bg-white border border-soft-shadow">{children}</div>
+        <div className="flex flex-col w-full relative z-1 py-2 bg-white">{children}</div>
       </div>
     )
   );
@@ -55,7 +55,7 @@ const Item: React.FC<HTMLAttributes<HTMLDivElement>> = ({ className, children, o
         onClick?.(e);
       }}
       {...restProps}
-      className={`hoverable px-base py-1 capitalize ${className}`}
+      className={`menu-item ${className}`}
     >
       {children}
     </div>

@@ -1,5 +1,5 @@
 import { GroupedDeck, Randomizer, Section } from "@/interfaces/interfaces";
-import { createContext } from "react";
+import { createContext, RefObject } from "react";
 
 interface MainContext {
   /**
@@ -15,6 +15,8 @@ interface MainContext {
   deck: GroupedDeck | null;
   resetDeck: () => void;
   randomize: () => void;
+  deckName: RefObject<string>;
+  updateName: (name: string) => void;
 }
 
 export const MainContext = createContext<MainContext>({
@@ -25,4 +27,6 @@ export const MainContext = createContext<MainContext>({
   deck: null,
   resetDeck() {},
   randomize() {},
+  deckName: { current: "" },
+  updateName() {},
 });

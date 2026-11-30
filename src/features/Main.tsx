@@ -1,11 +1,12 @@
 import { GroupedDeck, Randomizer, Section } from "@/interfaces/interfaces";
 import { MainContext } from "@/stores/useMain";
 import { generateDeck } from "@/utils/executors";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import "remixicon/fonts/remixicon.css";
 import "../styles/global.css";
 import { DeckDisplay } from "./deck/DeckDisplay";
 import { SectionDisplay } from "./section/SectionDisplay";
+import { Footer } from "./Footer";
 
 export const Main = () => {
   /**
@@ -13,6 +14,7 @@ export const Main = () => {
    */
   const [sections, setSections] = useState<Randomizer>([]);
   const [deck, setDeck] = useState<GroupedDeck | null>(null);
+  const deckName = useRef<string>("");
 
   /**
    * crud
@@ -27,23 +29,30 @@ export const Main = () => {
    */
   const randomize = () => setDeck(generateDeck(sections));
   const resetDeck = () => setDeck(null);
+  const updateName = (value: string) => (deckName.current = value);
 
   const ctxValue = {
     sections,
-    deck,
     addSection,
     deleteSection,
     updateSection,
+    deck,
     resetDeck,
     randomize,
+    deckName,
+    updateName,
   };
 
   return (
-    <div className="w-screen h-dvh flex max-sm:flex-col-reverse gap-medium p-medium bg-primary font-oxanium">
-      <MainContext.Provider value={ctxValue}>
-        <DeckDisplay />
-        <SectionDisplay />
-      </MainContext.Provider>
+    <div className="flex flex-col w-full gap-base p-base max-w-super mx-auto">
+      <h1 className="text-3xl font-bold leading-8 py-2">Yu-Gi-Oh! Deck Randomizer</h1>
+      <div className="flex flex-col gap-base">
+        <MainContext.Provider value={ctxValue}>
+          <SectionDisplay />
+          <DeckDisplay />
+        </MainContext.Provider>
+      </div>
+      <Footer />
     </div>
   );
 };

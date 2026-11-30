@@ -1,8 +1,12 @@
 import { Dropdown } from "@/components/dropdown/Dropdown";
-import { sectionCategories } from "@/constants/constants";
-import { Section, SectionType } from "@/interfaces/interfaces";
+import { sectionCategories, typeOptions } from "@/constants/constants";
+import { SectionType } from "@/interfaces/interfaces";
 import { MainContext } from "@/stores/useMain";
 import { useContext } from "react";
+
+const defaultRequirements = (type: keyof typeof typeOptions) => ({
+  type: typeOptions[type],
+});
 
 export const AddSection = () => {
   const { addSection } = useContext(MainContext);
@@ -12,14 +16,14 @@ export const AddSection = () => {
       id: crypto.randomUUID(),
       quantity: 0,
       type: option,
-      requirements: [] as Section["requirements"],
+      requirements: defaultRequirements(option),
     });
   };
 
   return (
-    <Dropdown className="grow min-h-section shrink-0">
-      <Dropdown.Toggle className="border-dashed grow empty-placeholder h-full button">Add Ruleset</Dropdown.Toggle>
-      <Dropdown.Menu className="top-0 right-full mr-medium">
+    <Dropdown>
+      <Dropdown.Toggle className="button">Add Ruleset</Dropdown.Toggle>
+      <Dropdown.Menu className="bottom-full -mb-px">
         {sectionCategories.map((option) => (
           <Dropdown.Item key={option} onClick={handleAdd(option)}>
             {option}

@@ -1,7 +1,6 @@
 import { ButtonHTMLAttributes, createContext, CSSProperties, MouseEvent, useContext } from "react";
 import { createPortal } from "react-dom";
 import { useBlur } from "../../hooks/useBlur";
-import styles from "./popup.module.css";
 
 const PopupContext = createContext<Pick<ReturnType<typeof useBlur>, "focus" | "isFocused" | "unFocus">>({
   focus: () => {},
@@ -32,9 +31,9 @@ const Header: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { unFocus } = useContext(PopupContext);
 
   return (
-    <div className={styles.header}>
+    <div className="flex justify-between items-center text-xl pl-1">
       {children}
-      <button className={`${styles.closeButton}`} onClick={unFocus}>
+      <button className="h-full aspect-square flex items-center justify-center cursor-pointer" onClick={unFocus}>
         <i className="ri-close-line" />
       </button>
     </div>
@@ -71,9 +70,12 @@ const Display: React.FC<{
   return (
     isFocused &&
     createPortal(
-      <div className={styles.display}>
-        <div className={styles.cover} onClick={unFocus} />
-        <div style={style} className={`${styles.body} ${className}`}>
+      <div className="w-screen h-screen fixed top-0 left-0 z-999 flex items-center justify-center">
+        <div className="w-full h-full absolute top-0 left-0 bg-black/50" onClick={unFocus} />
+        <div
+          style={style}
+          className={`relative bg-white z-1 border-2 border-black/20 rounded-2xl w-120 m-auto p-6 flex flex-col overflow-hidden ${className}`}
+        >
           {children}
         </div>
       </div>,

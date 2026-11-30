@@ -1,5 +1,3 @@
-import styles from "./card-details.module.css";
-
 export const CardDetails = ({
   id,
   name,
@@ -21,7 +19,7 @@ export const CardDetails = ({
   scale,
 }: Card) => {
   return (
-    <div className={styles.container}>
+    <div className="">
       <span>{name}</span>
     </div>
   );

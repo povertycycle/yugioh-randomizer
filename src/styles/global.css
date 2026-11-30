@@ -1,50 +1,144 @@
-@import url("https://fonts.googleapis.com/css2?family=Oxanium:wght@200;300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Oxanium:wght@200;300;400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 /* design tokens */
 @theme {
-  --color-primary: #171717;
-  --color-secondary: #fafafa;
-  --color-soft-shadow: #e3e3e3;
-  --breakpoint-mobile: 480px;
-  --radius-box: 2px;
-  --radius-card: 4px;
+  /* color schemes */
+  --color-primary-1: #030e18;
+  --color-primary-2: #051b30; /* primary color */
+  --color-primary-3: #0a365f;
+  --color-primary-4: #0f518f;
+  --color-primary-5: #136bbe;
+  --color-primary-6: #89b5df;
+  --color-primary-7: #c4daef;
+  --color-primary-8: #e2edf7;
+  --color-primary: var(--color-primary-2);
+  --color-on-primary: #fafafa;
+  --color-primary-container: var(--color-primary-8);
+  --color-on-primary-container: var(--color-primary-3);
+
+  --color-secondary-1: #031a16;
+  --color-secondary-2: #06332b;
+  --color-secondary-3: #094c41;
+  --color-secondary-4: #0b6556;
+  --color-secondary-5: #2a796c; /* secondary color */
+  --color-secondary-6: #488c81;
+  --color-secondary-7: #85b2ab;
+  --color-secondary-8: #c2d9d5;
+  --color-secondary: var(--color-secondary-4);
+  --color-on-secondary: var(--color-secondary-8);
+  --color-secondary-container: var(--color-secondary-1);
+  --color-on-secondary-container: var(--color-secondary-3);
+
+  /* --color-tertiary-1: #3e184c; */
+  /* --color-tertiary-2: #4f1863; */
+  /* --color-tertiary-3: #711f8e; tertiary color */
+  /* --color-tertiary-4: #8c44a7; */
+  /* --color-tertiary-5: #dbb5e8; */
+  /* --color-tertiary: var(--color-tertiary-3); */
+  /* --color-on-tertiary: var(--color-tertiary-5); */
+  /* --color-tertiary-container: var(--color-tertiary-5); */
+  /* --color-on-tertiary-container: var(--color--tertiary-2); */
+
+  --color-error: #b3261e;
+  --color-on-error: #ffffff;
+  --color-error-container: #f9dedc;
+  --color-on-error-container: #8c1d18;
+  --color-soft-white: #fefcff;
+  --color-surface: var(--color-primary-5);
+  --color-on-surface: #1d1b20;
+
+  /* mobile utilities */
+  --breakpoint-mobile: 440px;
+  /* border-radius */
+  --radius-card: 8px;
+  /* spacing */
   --spacing-touch: 4px;
   --spacing-base: 16px;
+  --spacing-list: 18px;
   --spacing-medium: 24px;
-  --spacing-section: 180px;
-  --spacing-mobile: 480px;
+  --spacing-editor: 36px;
+  --spacing-half: 90px;
+  --spacing-label: 100px;
+  --spacing-dropdown: 240px;
+  --spacing-section: 360px;
+  --spacing-randomizer: 730px;
+  --spacing-super: 1440px;
+  --spacing-mobile: var(--breakpoint-mobile);
+  /* font systems */
   --font-oxanium: "Oxanium", sans-serif;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
 }
 
 /* utilities */
-@utility empty-placeholder {
-  @apply opacity-40 hover:opacity-70 transition-opacity;
+@utility color-primary {
+  @apply bg-primary text-on-primary;
 }
-@utility hoverable {
-  @apply cursor-pointer hover:bg-soft-shadow/35;
+@utility color-primary-container {
+  @apply bg-primary-container text-on-primary-container;
 }
-@utility hoverable-reverse {
-  @apply cursor-pointer hover:bg-primary;
+@utility color-secondary {
+  @apply bg-secondary text-on-secondary;
 }
-
-/* custom variants */
-@custom-variant theme-reverse (&:where([data-theme="reverse"]));
+@utility color-secondary-container {
+  @apply bg-secondary-container text-on-secondary-container;
+}
+@utility hoverable-primary-container {
+  @apply bg-primary-7;
+}
 
 /* global styles */
 @layer base {
+  /* layouts */
   .card {
-    @apply rounded-card bg-secondary max-mobile:w-full p-base;
+    @apply border-primary border-2 p-medium;
   }
-  .button {
-    @apply w-full h-10 bg-white border-2 border-primary text-primary rounded-box font-bold hoverable;
+  input {
+    @apply border-primary border-b-2 px-touch;
+  }
+  .button,
+  .button-icon,
+  .button-dropdown {
+    @apply w-fit px-base font-bold bg-primary text-on-primary cursor-pointer;
 
-    @variant theme-reverse {
-      @apply bg-primary text-secondary hoverable-reverse;
+    &[data-theme="base"] {
+      @apply bg-primary text-on-primary;
     }
+
+    &[data-theme="light"] {
+      @apply bg-primary-container text-on-primary-container;
+    }
+
+    &[data-theme="red"] {
+      @apply bg-error-container text-on-error-container;
+    }
+  }
+  .button,
+  .button-icon {
+    @apply h-10;
+  }
+  .button-icon {
+    @apply px-0 aspect-square;
+  }
+  .button-dropdown {
+    @apply h-editor text-base;
+  }
+  .menu {
+    @apply max-h-dropdown overflow-y-scroll;
+  }
+  .menu-item {
+    @apply px-base py-1 capitalize hover:bg-primary-8 cursor-pointer;
   }
 }
 
 /* individual components */
 @layer components {
+  .nav__icon {
+    @apply text-2xl opacity-65 hover:opacity-90;
+  }
+}
+
+body {
+  font-family: "Oxanium";
+  background: var(--color-soft-white);
 }

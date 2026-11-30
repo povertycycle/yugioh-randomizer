@@ -1,28 +1,3 @@
-@reference "tailwindcss";
-
-.container {
-  @apply translate-y-4 -translate-x-1/2 transition-transform fixed top-0 left-1/2 z-[1000];
-}
-.wrapper {
-  /* @apply; */
-
-  &[data-color="normal"] {
-    /* @apply; */
-  }
-
-  &[data-color="error"] {
-    /* @apply; */
-  }
-
-  & > span {
-    /* @apply; */
-  }
-
-  & > button {
-    /* @apply; */
-  }
-}
-
 .toast {
   animation: anim-toast 0.2s ease-in-out;
 }

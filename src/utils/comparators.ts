@@ -1,4 +1,4 @@
-import { RandomizerCategory, SectionType } from "@/interfaces/interfaces";
+import { NumberKey, RandomizerCategory, SectionType } from "@/interfaces/interfaces";
 import sets from "@/constants/sets.json";
 
 const cardSets: Record<
@@ -23,7 +23,6 @@ const typeComparison: Record<RandomizerCategory, keyof Card> = {
  * types
  */
 type ReturnValue = (card: Card) => boolean;
-type NumberKey = Extract<keyof Card, "atk" | "def" | "level" | "scale">;
 
 /**
  * comparator generators

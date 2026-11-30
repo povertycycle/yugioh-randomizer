@@ -3,7 +3,7 @@ import { Toolbar } from "./components/toolbar/Toolbar";
 
 export const DeckDisplay = () => {
   return (
-    <div className="grow overflow-auto card">
+    <div className="w-full card h-full flex flex-col">
       <Toolbar />
       <DeckList />
     </div>

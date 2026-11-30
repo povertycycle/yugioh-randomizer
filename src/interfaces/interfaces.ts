@@ -13,7 +13,7 @@ interface Requirements {
   archetype: string;
   attribute: string;
   typeLines: string[]; // only in monsters
-  type: string[];
+  types: string[];
   level: [number, Comparator];
   scale: [number, Comparator];
   atk: [number, Comparator];
@@ -27,6 +27,7 @@ interface Requirements {
 /**
  * actual randomizer type
  */
+export type NumberKey = Extract<keyof Card, "atk" | "def" | "level" | "scale">;
 export type SectionType = RandomizerCategory;
 export interface Section {
   id: string;

@@ -1,15 +1,16 @@
 import { ChangeEvent, KeyboardEvent } from "react";
 
 interface InputNumberProps {
+  className?: string;
   value: number | null | undefined;
-  onChange: (value: number) => void;
+  onChange: (value: number | null) => void;
   max?: number;
 }
 
-export const InputNumber = ({ value, onChange, max = 80 }: InputNumberProps) => {
+export const InputNumber = ({ className, value, onChange, max = 80 }: InputNumberProps) => {
   const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
-    const newValue = parseInt(e.target.value.replaceAll(/\D+/g, "") ?? "0");
-    onChange(Math.min(newValue, max));
+    const newValue = e.target.value.replaceAll(/\D+/g, "");
+    onChange(!!newValue ? Math.min(parseInt(newValue), max) : null);
   };
 
   function removeInput(e: KeyboardEvent<HTMLInputElement>) {
@@ -18,5 +19,13 @@ export const InputNumber = ({ value, onChange, max = 80 }: InputNumberProps) => 
     }
   }
 
-  return <input type="text" value={value ?? "0"} onKeyDown={removeInput} onChange={handleChange} />;
+  return (
+    <input
+      type="text"
+      className={`w-16 ${className}`}
+      value={value ?? "0"}
+      onKeyDown={removeInput}
+      onChange={handleChange}
+    />
+  );
 };

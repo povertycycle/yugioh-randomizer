@@ -1,28 +1,30 @@
-import { Popup } from "@/components/popup/Popup";
 import { Section } from "@/interfaces/interfaces";
-import { Details } from "./components/details/Details";
-import { EditMode } from "./components/edit-mode/EditMode";
-import { useContext } from "react";
 import { MainContext } from "@/stores/useMain";
+import { useContext, useState } from "react";
+import { EditMode } from "./components/EditMode";
+import { DisplayMode } from "./components/DisplayMode";
 
 export const Randomizer = (props: Section) => {
   const { deleteSection } = useContext(MainContext);
+  const [editMode, setEditMode] = useState<boolean>(false);
+
+  const openEdit = () => setEditMode(true);
+  const closeEdit = () => setEditMode(false);
 
   return (
-    <Details section={props}>
-      <div className="flex gap-base ml-auto w-fit mt-auto">
-        <button className="aspect-square w-auto button" onClick={() => deleteSection(props.id)}>
+    <div className="border-2 border-primary flex flex-col w-section shrink-0">
+      <div className="flex w-full justify-end border-b-2 border-primary gap-touch">
+        <h1 className="my-auto mr-auto px-base font-bold capitalize">{props.type}</h1>
+        {!editMode && (
+          <button className="button-icon" onClick={openEdit}>
+            <i className="ri-edit-line" />
+          </button>
+        )}
+        <button className="button-icon" onClick={() => deleteSection(props.id)}>
           <i className="ri-delete-bin-line" />
         </button>
-        <Popup>
-          <Popup.Toggle className="aspect-square w-auto button">
-            <i className="ri-edit-line" />
-          </Popup.Toggle>
-          <Popup.Display className="">
-            <EditMode initialValue={props} />
-          </Popup.Display>
-        </Popup>
       </div>
-    </Details>
+      {editMode ? <EditMode initialValue={props} closeEdit={closeEdit} /> : <DisplayMode {...props} />}
+    </div>
   );
 };
